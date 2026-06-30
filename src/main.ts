@@ -1,11 +1,50 @@
-import { app, BrowserWindow } from 'electron';
+import { app, BrowserWindow, ipcMain } from 'electron';
 import path from 'node:path';
 import started from 'electron-squirrel-startup';
+import type { QumraNodeUsbPrinter } from '@qumra/node-usb';
 
 // Handle creating/removing shortcuts on Windows when installing/uninstalling.
 if (started) {
   app.quit();
 }
+
+// ── الطباعة الحرارية (node-usb) ─────────────────────────────────
+// الـrenderer يبني الفاتورة ويرسل البايتات هنا عبر window.qumraNative (preload).
+let printer: QumraNodeUsbPrinter | null = null;
+
+// @qumra/node-usb حزمة ESM ⇒ نحمّلها عبر import() ديناميكي من سياق main.
+async function getPrinter(): Promise<QumraNodeUsbPrinter> {
+  if (printer) return printer;
+  const { QumraNodeUsbPrinter } = await import('@qumra/node-usb');
+  printer = new QumraNodeUsbPrinter();
+  return printer;
+}
+
+// connect() في node-usb يفضّل تعريف فئة الطابعة (USB class 7) فلا يمسك
+// محوّل شبكة/تخزين بالخطأ (تفادياً لـ LIBUSB_ERROR_ACCESS).
+async function ensureConnected(): Promise<QumraNodeUsbPrinter> {
+  const p = await getPrinter();
+  if (p.connected) return p;
+  await p.connect();
+  return p;
+}
+
+ipcMain.handle('printer:list', async () => (await getPrinter()).list());
+
+ipcMain.handle('printer:connect', async () => {
+  const p = await ensureConnected();
+  const [device] = await p.list();
+  return { transport: 'bridge', ...(device ?? {}) };
+});
+
+ipcMain.handle('printer:print', async (_e, bytes: number[]) => {
+  const p = await ensureConnected();
+  await p.print(Uint8Array.from(bytes));
+});
+
+ipcMain.handle('printer:disconnect', async () => {
+  if (printer?.connected) await printer.disconnect();
+});
 const iconPath = app.isPackaged
   ? path.join(process.resourcesPath, 'assets', 'icon.ico')
   : path.join(__dirname, '..', '..', 'assets', 'icon.ico');

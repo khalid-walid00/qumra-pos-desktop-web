@@ -1,17 +1,18 @@
 /**
- * The preload script runs before `renderer.tsx` is loaded inside the Electron
- * renderer process. It has access to Node.js / Electron APIs and is the place
- * to expose a safe, typed bridge to the renderer via `contextBridge`.
+ * preload — يعمل في سياق معزول قبل تحميل الـrenderer، ويكشف «جسراً» آمناً.
+ *
+ * مجرد وجود window.qumraNative هو ما يجعل @qumra/pos يختار جسر node-usb
+ * تلقائياً بدل WebUSB. البايتات تُمرَّر كـ number[] لتعبر حدود IPC بأمان.
  *
  * https://www.electronjs.org/docs/latest/tutorial/process-model#preload-scripts
- *
- * Example:
- *
- * ```ts
- * import { contextBridge, ipcRenderer } from 'electron';
- *
- * contextBridge.exposeInMainWorld('api', {
- *   ping: () => ipcRenderer.invoke('ping'),
- * });
- * ```
  */
+
+import { contextBridge, ipcRenderer } from "electron";
+
+contextBridge.exposeInMainWorld("qumraNative", {
+  print: (bytes: number[] | Uint8Array) =>
+    ipcRenderer.invoke("printer:print", Array.from(bytes)),
+  connect: () => ipcRenderer.invoke("printer:connect"),
+  disconnect: () => ipcRenderer.invoke("printer:disconnect"),
+  list: () => ipcRenderer.invoke("printer:list"),
+});

@@ -42,9 +42,11 @@
     "vite": "^5.4.21"
   },
   "dependencies": {
+    "@qumra/node-usb": "^0.1.5",
     "@qumra/shared": "workspace:*",
     "electron-squirrel-startup": "^1.0.1",
     "react": "^19.2.7",
-    "react-dom": "^19.2.7"
+    "react-dom": "^19.2.7",
+    "usb": "^3.0.0"
   }
 }
