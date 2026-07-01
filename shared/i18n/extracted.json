@@ -1,0 +1,2397 @@
+{
+  "byKey": {
+    ">مسح_الباركود</div>_<div_classname=": {
+      "ar": ">مسح الباركود</div>\r\n          <div className=",
+      "files": ["components\\custom\\BarcodeScannerModal.tsx"]
+    },
+    ">_وجّه_الكاميرا_نحو_الباركود": {
+      "ar": ">\r\n            وجّه الكاميرا نحو الباركود للمسح التلقائي\r\n          </div>\r\n        </div>\r\n\r\n        <div className=",
+      "files": ["components\\custom\\BarcodeScannerModal.tsx"]
+    },
+    "replace_/[^؀_ۿa_za_z]/g": {
+      "ar": ").replace(/[^؀-ۿA-Za-z]/g, ",
+      "files": ["components\\custom\\ProductPatch.tsx"]
+    },
+    "><title>إيصال</title>_<style>${styles}</style>_<style>_root_{": {
+      "ar": "><title>إيصال</title>\r\n<style>${styles}</style>\r\n<style>\r\n  :root { ${cssVarsBlock} }\r\n  @page { margin: 0; size: auto; }\r\n  body { display: flex; justify-content: center; padding: 16px; background: #fff; }\r\n  * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }\r\n</style>\r\n</head>\r\n<body>${html}\r\n<script>\r\nwindow.onload = function () {\r\n  setTimeout(function () { window.print(); window.close(); }, 200);\r\n};\r\n</script>\r\n</body></html>",
+      "files": ["components\\custom\\ReceiptPaper.tsx"]
+    },
+    ">متجر_ميني_كيدز</div>_<div_classname=": {
+      "ar": ">متجر ميني كيدز</div>\r\n          <div className=",
+      "files": ["components\\custom\\ReceiptPaper.tsx"]
+    },
+    ">الرياض_—_العليا</div>_<div_classname=": {
+      "ar": ">الرياض — العليا</div>\r\n          <div className=",
+      "files": ["components\\custom\\ReceiptPaper.tsx"]
+    },
+    ">_الرقم_الضريبي_300012345600003_</div>": {
+      "ar": ">\r\n            الرقم الضريبي: 300012345600003\r\n          </div>\r\n        </div>\r\n\r\n        <div className=",
+      "files": ["components\\custom\\ReceiptPaper.tsx"]
+    },
+    ">_<span>الفاتورة</span>_<span>#{poshandel}</span>_</div>_<div": {
+      "ar": ">\r\n            <span>الفاتورة</span>\r\n            <span>#{posHandel}</span>\r\n          </div>\r\n          <div className=",
+      "files": ["components\\custom\\ReceiptPaper.tsx"]
+    },
+    ">_<span>التاريخ</span>_<span>_{fmtdatear_now": {
+      "ar": ">\r\n            <span>التاريخ</span>\r\n            <span>\r\n              {fmtDateAr(now)} {fmtClock(now)}\r\n            </span>\r\n          </div>\r\n          <div className=",
+      "files": ["components\\custom\\ReceiptPaper.tsx"]
+    },
+    ">_<span>الكاشير</span>_<span>عبد_الله_س": {
+      "ar": ">\r\n            <span>الكاشير</span>\r\n            <span>عبد الله س.</span>\r\n          </div>\r\n          {customerName && (\r\n            <div className=",
+      "files": ["components\\custom\\ReceiptPaper.tsx"]
+    },
+    ">_<span>العميل</span>_<span_classname=": {
+      "ar": ">\r\n              <span>العميل</span>\r\n              <span className=",
+      "files": ["components\\custom\\ReceiptPaper.tsx"]
+    },
+    ">_<span>المجموع</span>_<span>{fmtsar_subtotal_}</span>": {
+      "ar": ">\r\n            <span>المجموع</span>\r\n            <span>{fmtSAR(subtotal)}</span>\r\n          </div>\r\n          {discountAmt > 0 && (\r\n            <div className=",
+      "files": ["components\\custom\\ReceiptPaper.tsx"]
+    },
+    ">_<span>خصم</span>_<span>_{fmtsar_discountamt": {
+      "ar": ">\r\n              <span>خصم</span>\r\n              <span>-{fmtSAR(discountAmt)}</span>\r\n            </div>\r\n          )}\r\n          <div className=",
+      "files": ["components\\custom\\ReceiptPaper.tsx"]
+    },
+    ">_<span>ض_القيمة_المضافة_15%</span>": {
+      "ar": ">\r\n            <span>ض. القيمة المضافة 15%</span>\r\n            <span>{fmtSAR(vat)}</span>\r\n          </div>\r\n          <div className=",
+      "files": ["components\\custom\\ReceiptPaper.tsx"]
+    },
+    ">_<span>الإجمالي</span>_<span>{fmtsar_total_}": {
+      "ar": ">\r\n            <span>الإجمالي</span>\r\n            <span>{fmtSAR(total)} ر.س</span>\r\n          </div>\r\n          <div className=",
+      "files": ["components\\custom\\ReceiptPaper.tsx"]
+    },
+    ">_<span>طريقة_الدفع</span>_<span_classname=": {
+      "ar": ">\r\n            <span>طريقة الدفع</span>\r\n            <span className=",
+      "files": ["components\\custom\\ReceiptPaper.tsx"]
+    },
+    ">_<span>المدفوع</span>_<span>{fmtsar_tendered_}</span>": {
+      "ar": ">\r\n                <span>المدفوع</span>\r\n                <span>{fmtSAR(tendered)}</span>\r\n              </div>\r\n              <div className=",
+      "files": ["components\\custom\\ReceiptPaper.tsx"]
+    },
+    ">_<span>الباقي</span>_<span>{fmtsar_change_}</span>": {
+      "ar": ">\r\n                <span>الباقي</span>\r\n                <span>{fmtSAR(change)}</span>\r\n              </div>\r\n            </>\r\n          )}\r\n        </div>\r\n\r\n        <div className=",
+      "files": ["components\\custom\\ReceiptPaper.tsx"]
+    },
+    ">شكراً_لزيارتكم</div>_<div_classname=": {
+      "ar": ">شكراً لزيارتكم</div>\r\n          <div className=",
+      "files": ["components\\custom\\ReceiptPaper.tsx"]
+    },
+    ">_الرجاء_الاحتفاظ_بالإيصال_للاستبدال": {
+      "ar": ">\r\n            الرجاء الاحتفاظ بالإيصال للاستبدال\r\n          </div>\r\n          <div\r\n            className=",
+      "files": ["components\\custom\\ReceiptPaper.tsx"]
+    },
+    ">تعديل_الفاتورة</div>_<div_classname=": {
+      "ar": ">تعديل الفاتورة</div>\r\n          <div className=",
+      "files": ["components\\custom\\RemoveItemsModal.tsx"]
+    },
+    ">_عدّل_الكميات_لكل_صنف": {
+      "ar": ">\r\n            عدّل الكميات لكل صنف\r\n          </div>\r\n        </div>\r\n        <button\r\n          onClick={handleClose}\r\n          className=",
+      "files": ["components\\custom\\RemoveItemsModal.tsx"]
+    },
+    ">سيتم_الحذف</span>_}_</div>_<div": {
+      "ar": ">سيتم الحذف</span>\r\n                  )}\r\n                </div>\r\n                <div className=",
+      "files": ["components\\custom\\RemoveItemsModal.tsx"]
+    },
+    "سيتم_إرجاع_جميع_الأصناف": {
+      "ar": "سيتم إرجاع جميع الأصناف",
+      "files": ["components\\custom\\RemoveItemsModal.tsx"]
+    },
+    "سيتم_حذف_${removedcount}_صنف": {
+      "ar": "سيتم حذف ${removedCount} صنف",
+      "files": ["components\\custom\\RemoveItemsModal.tsx"]
+    },
+    "لم_يتم_إجراء_أي_تغيير": {
+      "ar": "لم يتم إجراء أي تغيير",
+      "files": ["components\\custom\\RemoveItemsModal.tsx"]
+    },
+    "onclick={handleclose}>_إلغاء_</btn>_{allremoved_<btn": {
+      "ar": " onClick={handleClose}>\r\n            إلغاء\r\n          </Btn>\r\n          {allRemoved ? (\r\n            <Btn\r\n              variant=",
+      "files": ["components\\custom\\RemoveItemsModal.tsx"]
+    },
+    "icon={<icons_undo_size={14}_/>}_disabled={ispending}": {
+      "ar": "\r\n              icon={<Icons.Undo size={14} />}\r\n              disabled={isPending}\r\n              onClick={handleConfirm}\r\n            >\r\n              إرجاع الفاتورة\r\n            </Btn>\r\n          ) : (\r\n            <Btn\r\n              variant=",
+      "files": ["components\\custom\\RemoveItemsModal.tsx"]
+    },
+    ">جارٍ_تجهيز_التطبيق_</div>_</div>": {
+      "ar": ">جارٍ تجهيز التطبيق…</div>\r\n      </div>\r\n    </div>\r\n  );\r\n}\r\n\r\nexport function AuthGate({ children }: AuthGateProps) {\r\n  const token = useAuth((s) => s.token);\r\n  const app = useAuth((s) => s.app);\r\n  const locationId = useAuth((s) => s.locationId);\r\n  const signOut = useAuth((s) => s.signOut);\r\n  const isOnline = useNetworkStatus();\r\n  const [ready, setReady] = useState(false);\r\n  const [verifying, setVerifying] = useState(true);\r\n  const verified = useRef(false);\r\n\r\n  useEffect(() => {\r\n    const t = setTimeout(() => setReady(true), 600);\r\n    return () => clearTimeout(t);\r\n  }, []);\r\n\r\n  function removeAuthFromUrl() {\r\n    const cleaned = new URLSearchParams(window.location.search);\r\n    for (const k of [\r\n      ",
+      "files": ["components\\layout\\AuthGate.tsx"]
+    },
+    "ابحث_بالاسم_أو_رمز_المنتج": {
+      "ar": "ابحث بالاسم أو رمز المنتج...",
+      "files": ["components\\layout\\DashboardHeader.tsx"]
+    },
+    "مسح": {
+      "ar": "مسح",
+      "files": ["components\\layout\\DashboardHeader.tsx"]
+    },
+    "مسح_باركود": {
+      "ar": "مسح باركود",
+      "files": ["components\\layout\\DashboardHeader.tsx"]
+    },
+    ">_مبيعات_اليوم_</span>_{loading": {
+      "ar": ">\r\n            مبيعات اليوم\r\n          </span>\r\n\r\n          {loading ? (\r\n            <Skeleton className=",
+      "files": ["components\\layout\\DashboardHeader.tsx"]
+    },
+    ">_ر_س_</span>_</>": {
+      "ar": ">\r\n                    ر.س\r\n                  </span>\r\n                </>\r\n              )}\r\n            </span>\r\n          )}\r\n        </div>\r\n\r\n        <div className=",
+      "files": ["components\\layout\\DashboardHeader.tsx"]
+    },
+    ">_الفواتير_</span>_{loading_<skeleton": {
+      "ar": ">\r\n            الفواتير\r\n          </span>\r\n          {loading ? (\r\n            <Skeleton className=",
+      "files": ["components\\layout\\DashboardHeader.tsx"]
+    },
+    "إظهار_المبيعات": {
+      "ar": "إظهار المبيعات",
+      "files": ["components\\layout\\DashboardHeader.tsx"]
+    },
+    "إخفاء_المبيعات": {
+      "ar": "إخفاء المبيعات",
+      "files": ["components\\layout\\DashboardHeader.tsx"]
+    },
+    "مزامنة": {
+      "ar": "مزامنة...",
+      "files": ["components\\layout\\DashboardHeader.tsx"]
+    },
+    "متصل": {
+      "ar": "متصل",
+      "files": ["components\\layout\\DashboardHeader.tsx"]
+    },
+    "غير_متصل": {
+      "ar": "غير متصل",
+      "files": ["components\\layout\\DashboardHeader.tsx", "pages\\settings\\page.tsx"]
+    },
+    "صباحاً": {
+      "ar": "صباحاً",
+      "files": ["components\\layout\\DashboardHeader.tsx"]
+    },
+    "مساءً": {
+      "ar": "مساءً",
+      "files": ["components\\layout\\DashboardHeader.tsx"]
+    },
+    "نقطة_البيع": {
+      "ar": "نقطة البيع",
+      "files": ["components\\layout\\MobileHeader.tsx", "components\\layout\\SideNav.tsx"]
+    },
+    "الفواتير": {
+      "ar": "الفواتير",
+      "files": [
+        "components\\layout\\MobileHeader.tsx",
+        "components\\layout\\SideNav.tsx",
+        "pages\\invoices\\page.tsx"
+      ]
+    },
+    "الوردية": {
+      "ar": "الوردية",
+      "files": [
+        "components\\layout\\MobileHeader.tsx",
+        "components\\layout\\SideNav.tsx",
+        "pages\\shift\\page.tsx"
+      ]
+    },
+    "الجهاز": {
+      "ar": "الجهاز",
+      "files": ["components\\layout\\MobileHeader.tsx", "components\\layout\\SideNav.tsx"]
+    },
+    "قمرة": {
+      "ar": "قمرة",
+      "files": ["components\\layout\\MobileHeader.tsx"]
+    },
+    "فتح_القائمة": {
+      "ar": "فتح القائمة",
+      "files": ["components\\layout\\MobileHeader.tsx"]
+    },
+    ">القائمة</sheettitle>_<div_classname=": {
+      "ar": ">القائمة</SheetTitle>\n          <div className=",
+      "files": ["components\\layout\\SideNav.tsx"]
+    },
+    "توسيع_القائمة": {
+      "ar": "توسيع القائمة",
+      "files": ["components\\layout\\SideNav.tsx"]
+    },
+    "sideoffset={6}>_توسيع_</tooltipcontent>_</tooltip>_<tooltip>": {
+      "ar": " sideOffset={6}>\n            توسيع\n          </TooltipContent>\n        </Tooltip>\n        <Tooltip>\n          <TooltipTrigger asChild>{brandButton}</TooltipTrigger>\n          <TooltipContent side=",
+      "files": ["components\\layout\\SideNav.tsx"]
+    },
+    "طي_القائمة": {
+      "ar": "طي القائمة",
+      "files": ["components\\layout\\SideNav.tsx"]
+    },
+    "/>_</button>_</tooltiptrigger>_<tooltipcontent_sideoffset={6}>طي</tooltipcontent>": {
+      "ar": " />\n          </button>\n        </TooltipTrigger>\n        <TooltipContent sideOffset={6}>طي</TooltipContent>\n      </Tooltip>\n    </div>\n  );\n}\n\nfunction UserFooter({ collapsed }: { collapsed: boolean }) {\n  const user = useAuth((s) => s.user);\n  const signOut = useAuth((s) => s.signOut);\n  const name = user?.name ?? ",
+      "files": ["components\\layout\\SideNav.tsx"]
+    },
+    "كاشير": {
+      "ar": "كاشير",
+      "files": ["components\\layout\\SideNav.tsx"]
+    },
+    "/>_<span>لوحة_التحكم</span>_</a>_</dropdownmenuitem>": {
+      "ar": " />\n              <span>لوحة التحكم</span>\n            </a>\n          </DropdownMenuItem>\n          <DropdownMenuSeparator />\n          <DropdownMenuItem\n            onSelect={() => {\n              if (confirm(",
+      "files": ["components\\layout\\SideNav.tsx"]
+    },
+    "أم_محمد": {
+      "ar": "أم محمد",
+      "files": ["data\\catalog.ts"]
+    },
+    "زائر": {
+      "ar": "زائر",
+      "files": ["data\\catalog.ts", "hooks\\useOrders.ts", "pages\\invoices\\page.tsx"]
+    },
+    "فشل_إنشاء_الفاتورة": {
+      "ar": "فشل إنشاء الفاتورة",
+      "files": [
+        "hooks\\useCheckout.ts",
+        "pages\\pos\\_components\\modals\\PaymentModal.tsx"
+      ]
+    },
+    "الكل": {
+      "ar": "الكل",
+      "files": ["hooks\\useCollections.ts"]
+    },
+    "فشل_تحميل_الدول": {
+      "ar": "فشل تحميل الدول",
+      "files": ["hooks\\useCountries.ts"]
+    },
+    "لم_يتم_العثور_على_منفذ": {
+      "ar": "لم يتم العثور على منفذ USB مناسب",
+      "files": ["hooks\\useHardwareUSB.ts"]
+    },
+    "webusb_غير_مدعوم": {
+      "ar": "WebUSB غير مدعوم",
+      "files": ["hooks\\useHardwareUSB.ts"]
+    },
+    "الطابعة_غير_متصلة": {
+      "ar": "الطابعة غير متصلة",
+      "files": ["hooks\\useHardwareUSB.ts", "pages\\pos\\_components\\TicketPanel.tsx"]
+    },
+    "قمرة_pos\\n": {
+      "ar": "قمرة POS\\n",
+      "files": ["hooks\\useHardwareUSB.ts"]
+    },
+    "طباعة_اختبارية\\n": {
+      "ar": "طباعة اختبارية\\n",
+      "files": ["hooks\\useHardwareUSB.ts"]
+    },
+    "التاريخ_${new_date_tolocaledatestring": {
+      "ar": "التاريخ: ${new Date().toLocaleDateString(",
+      "files": ["hooks\\useHardwareUSB.ts"]
+    },
+    "الوقت_${new_date_tolocaletimestring": {
+      "ar": "الوقت: ${new Date().toLocaleTimeString(",
+      "files": ["hooks\\useHardwareUSB.ts"]
+    },
+    "\\nحالة_الطابعة_جاهزة_✓\\n": {
+      "ar": "\\nحالة الطابعة: جاهزة ✓\\n",
+      "files": ["hooks\\useHardwareUSB.ts"]
+    },
+    "شكراً_لاستخدام_قمرة\\n": {
+      "ar": "شكراً لاستخدام قمرة\\n",
+      "files": ["hooks\\useHardwareUSB.ts"]
+    },
+    "الميزان_الرقمي_يدعم_وضع_الخادم": {
+      "ar": "الميزان الرقمي يدعم وضع الخادم المحلي فقط حاليًا",
+      "files": ["hooks\\useHardwareUSB.ts"]
+    },
+    "الدفع_بالبطاقة_مرفوض": {
+      "ar": "الدفع بالبطاقة مرفوض",
+      "files": ["hooks\\useHardwareUSB.ts"]
+    },
+    "مكتملة": {
+      "ar": "مكتملة",
+      "files": ["hooks\\useOrders.ts", "pages\\invoices\\page.tsx"]
+    },
+    "مرتجعة": {
+      "ar": "مرتجعة",
+      "files": [
+        "hooks\\useOrders.ts",
+        "pages\\invoices\\page.tsx",
+        "pages\\shift\\page.tsx"
+      ]
+    },
+    "ملغاة": {
+      "ar": "ملغاة",
+      "files": ["hooks\\useOrders.ts", "pages\\invoices\\page.tsx"]
+    },
+    "قيد_الانتظار": {
+      "ar": "قيد الانتظار",
+      "files": ["hooks\\useOrders.ts", "pages\\invoices\\page.tsx"]
+    },
+    "نقدي": {
+      "ar": "نقدي",
+      "files": [
+        "hooks\\useOrders.ts",
+        "pages\\pos\\_components\\modals\\ReceiptModal.tsx",
+        "pages\\shift\\page.tsx"
+      ]
+    },
+    "بطاقة_مدى/فيزا": {
+      "ar": "بطاقة مدى/فيزا",
+      "files": [
+        "hooks\\useOrders.ts",
+        "lib\\constants\\payment.constant.ts",
+        "pages\\shift\\page.tsx"
+      ]
+    },
+    "تحويل": {
+      "ar": "تحويل",
+      "files": [
+        "hooks\\useOrders.ts",
+        "pages\\pos\\_components\\modals\\ReceiptModal.tsx",
+        "pages\\shift\\page.tsx"
+      ]
+    },
+    "لا_توجد_وردية_مفتوحة": {
+      "ar": "لا توجد وردية مفتوحة",
+      "files": ["hooks\\useShiftMutations.ts", "pages\\shift\\page.tsx"]
+    },
+    "نقداً": {
+      "ar": "نقداً",
+      "files": ["lib\\constants\\payment.constant.ts"]
+    },
+    "دفع_كاش": {
+      "ar": "دفع كاش",
+      "files": ["lib\\constants\\payment.constant.ts"]
+    },
+    "قارئ_البطاقة": {
+      "ar": "قارئ البطاقة",
+      "files": ["lib\\constants\\payment.constant.ts"]
+    },
+    "تحويل_بنكي": {
+      "ar": "تحويل بنكي",
+      "files": ["lib\\constants\\payment.constant.ts"]
+    },
+    "دفع_مقسّم": {
+      "ar": "دفع مقسّم",
+      "files": ["lib\\constants\\payment.constant.ts"]
+    },
+    "بطاقة_+_نقدي": {
+      "ar": "بطاقة + نقدي",
+      "files": ["lib\\constants\\payment.constant.ts"]
+    },
+    "الفاتورة_غير_موجودة": {
+      "ar": "الفاتورة غير موجودة",
+      "files": ["lib\\local-server-actions\\orders.ts"]
+    },
+    "الاسم_قصير_جداً": {
+      "ar": "الاسم قصير جداً",
+      "files": ["lib\\schemes\\customer.schema.ts"]
+    },
+    "الاسم_طويل_جداً": {
+      "ar": "الاسم طويل جداً",
+      "files": ["lib\\schemes\\customer.schema.ts"]
+    },
+    "رقم_الجوال_غير_صحيح": {
+      "ar": "رقم الجوال غير صحيح",
+      "files": ["lib\\schemes\\customer.schema.ts"]
+    },
+    "بريد_إلكتروني_غير_صحيح": {
+      "ar": "بريد إلكتروني غير صحيح",
+      "files": ["lib\\schemes\\customer.schema.ts"]
+    },
+    "القيمة_غير_صحيحة": {
+      "ar": "القيمة غير صحيحة",
+      "files": ["lib\\schemes\\discount.schema.ts"]
+    },
+    "القيمة_لا_يمكن_أن_تكون": {
+      "ar": "القيمة لا يمكن أن تكون سالبة",
+      "files": ["lib\\schemes\\discount.schema.ts"]
+    },
+    "النسبة_لا_يمكن_أن_تتجاوز": {
+      "ar": "النسبة لا يمكن أن تتجاوز 100%",
+      "files": ["lib\\schemes\\discount.schema.ts"]
+    },
+    "الملاحظة_طويلة_جداً": {
+      "ar": "الملاحظة طويلة جداً",
+      "files": ["lib\\schemes\\note.schema.ts"]
+    },
+    "بدون_اسم": {
+      "ar": "بدون اسم",
+      "files": [
+        "lib\\stores\\cart.ts",
+        "pages\\pos\\_components\\modals\\CustomerModal.tsx",
+        "pages\\pos\\_components\\ProductsArea.tsx",
+        "pages\\pos\\_components\\TicketPanel.tsx"
+      ]
+    },
+    "الكاشير": {
+      "ar": "الكاشير",
+      "files": [
+        "lib\\utils\\auth-bootstrap.ts",
+        "pages\\location-picker\\page.tsx",
+        "pages\\shift\\page.tsx",
+        "pages\\store-picker\\page.tsx"
+      ]
+    },
+    "يناير": {
+      "ar": "يناير",
+      "files": ["lib\\utils\\format.ts"]
+    },
+    "فبراير": {
+      "ar": "فبراير",
+      "files": ["lib\\utils\\format.ts"]
+    },
+    "مارس": {
+      "ar": "مارس",
+      "files": ["lib\\utils\\format.ts"]
+    },
+    "أبريل": {
+      "ar": "أبريل",
+      "files": ["lib\\utils\\format.ts"]
+    },
+    "مايو": {
+      "ar": "مايو",
+      "files": ["lib\\utils\\format.ts"]
+    },
+    "يونيو": {
+      "ar": "يونيو",
+      "files": ["lib\\utils\\format.ts"]
+    },
+    "يوليو": {
+      "ar": "يوليو",
+      "files": ["lib\\utils\\format.ts"]
+    },
+    "أغسطس": {
+      "ar": "أغسطس",
+      "files": ["lib\\utils\\format.ts"]
+    },
+    "سبتمبر": {
+      "ar": "سبتمبر",
+      "files": ["lib\\utils\\format.ts"]
+    },
+    "أكتوبر": {
+      "ar": "أكتوبر",
+      "files": ["lib\\utils\\format.ts"]
+    },
+    "نوفمبر": {
+      "ar": "نوفمبر",
+      "files": ["lib\\utils\\format.ts"]
+    },
+    "ديسمبر": {
+      "ar": "ديسمبر",
+      "files": ["lib\\utils\\format.ts"]
+    },
+    "}_}_const_status_badge_record<invoicestatus": {
+      "ar": " },\r\n};\r\n\r\nconst STATUS_BADGE: Record<InvoiceStatus, string> = {\r\n  مكتملة: ",
+      "files": ["pages\\invoices\\page.tsx"]
+    },
+    "فواتير_اليوم_على_هذا_الجهاز": {
+      "ar": "فواتير اليوم على هذا الجهاز",
+      "files": ["pages\\invoices\\page.tsx"]
+    },
+    "اليوم": {
+      "ar": "اليوم",
+      "files": ["pages\\invoices\\page.tsx"]
+    },
+    "مرتجعات": {
+      "ar": "مرتجعات",
+      "files": ["pages\\invoices\\page.tsx", "pages\\shift\\page.tsx"]
+    },
+    "معلّقة": {
+      "ar": "معلّقة",
+      "files": ["pages\\invoices\\page.tsx"]
+    },
+    "كشف_الفواتير": {
+      "ar": "كشف الفواتير",
+      "files": ["pages\\invoices\\page.tsx"]
+    },
+    "المرجع": {
+      "ar": "المرجع",
+      "files": ["pages\\invoices\\page.tsx", "pages\\shift\\page.tsx"]
+    },
+    "الوقت": {
+      "ar": "الوقت",
+      "files": ["pages\\invoices\\page.tsx", "pages\\shift\\page.tsx"]
+    },
+    "العميل": {
+      "ar": "العميل",
+      "files": ["pages\\invoices\\page.tsx"]
+    },
+    "المشرف": {
+      "ar": "المشرف",
+      "files": ["pages\\invoices\\page.tsx"]
+    },
+    "القطع": {
+      "ar": "القطع",
+      "files": ["pages\\invoices\\page.tsx"]
+    },
+    "الدفع": {
+      "ar": "الدفع",
+      "files": ["pages\\invoices\\page.tsx"]
+    },
+    "الإجمالي": {
+      "ar": "الإجمالي",
+      "files": ["pages\\invoices\\page.tsx", "pages\\pos\\_components\\TicketPanel.tsx"]
+    },
+    "الحالة": {
+      "ar": "الحالة",
+      "files": ["pages\\invoices\\page.tsx"]
+    },
+    "${fmtsar_inv_total_}_ر": {
+      "ar": "${fmtSAR(inv.total)} ر.س",
+      "files": ["pages\\invoices\\page.tsx"]
+    },
+    "}}_>_بيع_جديد_</btn>": {
+      "ar": ");\r\n            }}\r\n          >\r\n            بيع جديد\r\n          </Btn>\r\n        </>\r\n      }\r\n    >\r\n      <div\r\n        className={cn(\r\n          ",
+      "files": ["pages\\invoices\\page.tsx"]
+    },
+    "ابحث_برقم_الفاتورة": {
+      "ar": "ابحث برقم الفاتورة...",
+      "files": ["pages\\invoices\\page.tsx"]
+    },
+    "}_فاتورة_{pagination_&&_pagination": {
+      "ar": "} فاتورة\r\n              {pagination && pagination.totalPages > 1 && (\r\n                <span className=",
+      "files": ["pages\\invoices\\page.tsx"]
+    },
+    "}الصفحة_{pagination_currentpage}_من_{pagination": {
+      "ar": "}الصفحة {pagination.currentPage} من {pagination.totalPages}\r\n                </span>\r\n              )}\r\n            </span>\r\n          </div>\r\n\r\n          <div className=",
+      "files": ["pages\\invoices\\page.tsx"]
+    },
+    ">جارٍ_تحميل_الفواتير_</div>_</div>": {
+      "ar": ">جارٍ تحميل الفواتير…</div>\r\n              </div>\r\n            ) : visibleCount === 0 ? (\r\n              <div className=",
+      "files": ["pages\\invoices\\page.tsx"]
+    },
+    ">_لا_توجد_فواتير_في": {
+      "ar": ">\r\n                لا توجد فواتير في هذا التصنيف\r\n              </div>\r\n            ) : (\r\n              <InvoicesList\r\n                list={displayList}\r\n                onPick={(inv) => setSelectedId(inv.id)}\r\n                selectedId={selected?.id}\r\n              />\r\n            )}\r\n\r\n            {pagination && pagination.totalPages > 1 && invoices.length > 0 && (\r\n              <div className=",
+      "files": ["pages\\invoices\\page.tsx"]
+    },
+    "disabled={page_<=_1_||_orders": {
+      "ar": "\r\n                    disabled={page <= 1 || orders.isLoading}\r\n                    onClick={() => setPage((p) => Math.max(1, p - 1))}\r\n                    icon={<Icons.ArrowRight size={14} />}\r\n                  >\r\n                    السابق\r\n                  </Btn>\r\n                  <Btn\r\n                    variant=",
+      "files": ["pages\\invoices\\page.tsx"]
+    },
+    "disabled={_pagination_hasnextpage_||_orders": {
+      "ar": "\r\n                    disabled={!pagination.hasNextPage || orders.isLoading}\r\n                    onClick={() => setPage((p) => p + 1)}\r\n                    iconRight={<Icons.ArrowLeft size={14} />}\r\n                  >\r\n                    التالي\r\n                  </Btn>\r\n                </div>\r\n              </div>\r\n            )}\r\n          </div>\r\n        </div>\r\n\r\n        {selected && (\r\n          <InvoiceDetail invoice={selected} onClose={() => setSelectedId(null)} />\r\n        )}\r\n      </div>\r\n    </PageShell>\r\n  );\r\n}\r\n\r\ninterface InvoicesListProps {\r\n  list: Invoice[];\r\n  onPick: (i: Invoice) => void;\r\n  selectedId?: string;\r\n}\r\n\r\nfunction InvoicesList({ list, onPick, selectedId }: InvoicesListProps) {\r\n  const grid =\r\n    ",
+      "files": ["pages\\invoices\\page.tsx"]
+    },
+    "grid_}_>_<span>المرجع</span>_<span>الوقت</span>": {
+      "ar": ",\r\n          grid,\r\n        )}\r\n      >\r\n        <span>المرجع</span>\r\n        <span>الوقت</span>\r\n        <span>العميل</span>\r\n        <span>المشرف</span>\r\n        <span className=",
+      "files": ["pages\\invoices\\page.tsx"]
+    },
+    ">القطع</span>_<span>الدفع</span>_<span_classname=": {
+      "ar": ">القطع</span>\r\n        <span>الدفع</span>\r\n        <span className=",
+      "files": ["pages\\invoices\\page.tsx"]
+    },
+    ">الإجمالي</span>_<span>الحالة</span>_</div>_{list_map": {
+      "ar": ">الإجمالي</span>\r\n        <span>الحالة</span>\r\n      </div>\r\n      {list.map((t) => {\r\n        const isSelected = t.id === selectedId;\r\n        return (\r\n          <button\r\n            key={t.id}\r\n            onClick={() => onPick(t)}\r\n            className={cn(\r\n              ",
+      "files": ["pages\\invoices\\page.tsx"]
+    },
+    ">ر_س</span>_</span>_<span_classname={cn": {
+      "ar": ">ر.س</span>\r\n            </span>\r\n            <span\r\n              className={cn(\r\n                ",
+      "files": ["pages\\invoices\\page.tsx", "pages\\pos\\_components\\ProductsArea.tsx"]
+    },
+    "طريقة_الدفع": {
+      "ar": "طريقة الدفع",
+      "files": ["pages\\invoices\\page.tsx"]
+    },
+    "ملاحظة": {
+      "ar": "ملاحظة",
+      "files": ["pages\\invoices\\page.tsx"]
+    },
+    ">الأصناف</div>_{invoice_items_map_l": {
+      "ar": ">الأصناف</div>\r\n        {invoice.items.map((l, i) => (\r\n          <div key={i} className=",
+      "files": ["pages\\invoices\\page.tsx"]
+    },
+    "المجموع": {
+      "ar": "المجموع",
+      "files": ["pages\\invoices\\page.tsx"]
+    },
+    "${fmtsar_subtotal_}_ر_س": {
+      "ar": "${fmtSAR(subtotal)} ر.س",
+      "files": ["pages\\invoices\\page.tsx"]
+    },
+    "ض_القيمة_المضافة_15%": {
+      "ar": "ض. القيمة المضافة (15%)",
+      "files": ["pages\\invoices\\page.tsx"]
+    },
+    "${fmtsar_vat_}_ر_س": {
+      "ar": "${fmtSAR(vat)} ر.س",
+      "files": ["pages\\invoices\\page.tsx"]
+    },
+    ">_<span>الإجمالي</span>_<span_classname=": {
+      "ar": ">\r\n          <span>الإجمالي</span>\r\n          <span className=",
+      "files": ["pages\\invoices\\page.tsx"]
+    },
+    ">ر_س</span>_</span>_</div>_</div>": {
+      "ar": ">ر.س</span>\r\n          </span>\r\n        </div>\r\n      </div>\r\n\r\n      <div className=",
+      "files": ["pages\\invoices\\page.tsx", "pages\\shift\\page.tsx"]
+    },
+    "}}_>_استئناف_</btn>_<>": {
+      "ar": ");\r\n            }}\r\n          >\r\n            استئناف\r\n          </Btn>\r\n        ) : (\r\n          <>\r\n            <Btn\r\n              variant=",
+      "files": ["pages\\invoices\\page.tsx"]
+    },
+    "full_icon={<icons_printer_size={14}_/>}": {
+      "ar": "\r\n              full\r\n              icon={<Icons.Printer size={14} />}\r\n              onClick={() => receiptRef.current?.print()}\r\n            >\r\n              طباعة الإيصال\r\n            </Btn>\r\n            {invoice.status === ",
+      "files": ["pages\\invoices\\page.tsx"]
+    },
+    "full_icon={<icons_settings_size={14}_/>}": {
+      "ar": "\r\n                  full\r\n                  icon={<Icons.Settings size={14} />}\r\n                  onClick={() => setShowRemoveModal(true)}\r\n                >\r\n                  تعديل\r\n                </Btn>\r\n                <Btn\r\n                  variant=",
+      "files": ["pages\\invoices\\page.tsx"]
+    },
+    "هل_أنت_متأكد_من_إرجاع": {
+      "ar": "هل أنت متأكد من إرجاع الفاتورة؟",
+      "files": ["pages\\invoices\\page.tsx"]
+    },
+    "جارٍ_الإرجاع": {
+      "ar": "جارٍ الإرجاع…",
+      "files": ["pages\\invoices\\page.tsx"]
+    },
+    "إرجاع_الفاتورة": {
+      "ar": "إرجاع الفاتورة",
+      "files": ["pages\\invoices\\page.tsx"]
+    },
+    ">_اختر_موقع_البيع_</h1>": {
+      "ar": ">\n            اختر موقع البيع\n          </h1>\n          <p className=",
+      "files": ["pages\\location-picker\\page.tsx"]
+    },
+    ">_هذا_الجهاز_هيشتغل_من": {
+      "ar": ">\n            هذا الجهاز هيشتغل من الموقع اللي تختاره. تقدر تغيّره من الشريط الجانبي.\n          </p>\n        </div>\n\n        <LocationsList selectedId={null} onSelect={(loc) => setLocation(loc._id)} />\n\n        <div className=",
+      "files": ["pages\\location-picker\\page.tsx"]
+    },
+    "تسجيل_خروج": {
+      "ar": "تسجيل خروج؟",
+      "files": ["pages\\location-picker\\page.tsx", "pages\\store-picker\\page.tsx"]
+    },
+    ">تغيير_الموقع</div>_<div_classname=": {
+      "ar": ">تغيير الموقع</div>\n          <div className=",
+      "files": ["pages\\location-picker\\_components\\LocationModal.tsx"]
+    },
+    ">_اختر_الموقع_اللي_عايز": {
+      "ar": ">\n            اختر الموقع اللي عايز تشتغل منه\n          </div>\n        </div>\n        <button\n          onClick={onClose}\n          className=",
+      "files": ["pages\\location-picker\\_components\\LocationModal.tsx"]
+    },
+    ">جارٍ_تحميل_المواقع_</div>_</div>": {
+      "ar": ">جارٍ تحميل المواقع…</div>\n      </div>\n    );\n  }\n\n  if (error) {\n    return (\n      <div className=",
+      "files": ["pages\\location-picker\\_components\\LocationsList.tsx"]
+    },
+    ">تعذّر_تحميل_المواقع</div>_<div_classname=": {
+      "ar": ">تعذّر تحميل المواقع</div>\n        <div className=",
+      "files": ["pages\\location-picker\\_components\\LocationsList.tsx"]
+    },
+    "icon={<icons_refresh_size={14}_/>}_onclick={": {
+      "ar": "\n          icon={<Icons.Refresh size={14} />}\n          onClick={() => void refetch()}\n        >\n          إعادة المحاولة\n        </Btn>\n      </div>\n    );\n  }\n\n  if (!data || data.length === 0) {\n    return (\n      <div className=",
+      "files": [
+        "pages\\location-picker\\_components\\LocationsList.tsx",
+        "pages\\store-picker\\page.tsx"
+      ]
+    },
+    ">_لا_توجد_مواقع_متاحة": {
+      "ar": ">\n        لا توجد مواقع متاحة لهذا الحساب.\n      </div>\n    );\n  }\n\n  return (\n    <div className=",
+      "files": ["pages\\location-picker\\_components\\LocationsList.tsx"]
+    },
+    ">_أساسي_</span>_}_</span>": {
+      "ar": ">\n                    أساسي\n                  </span>\n                )}\n              </span>\n              {subtitle && (\n                <span className=",
+      "files": ["pages\\location-picker\\_components\\LocationsList.tsx"]
+    },
+    "عرض_السلة": {
+      "ar": "عرض السلة",
+      "files": ["pages\\pos\\page.tsx"]
+    },
+    ">عرض_السلة</span>_</span>_<span_classname=": {
+      "ar": ">عرض السلة</span>\n          </span>\n          <span className=",
+      "files": ["pages\\pos\\page.tsx"]
+    },
+    ">ر_س</span>_</span>_</button>_}": {
+      "ar": ">ر.س</span>\n          </span>\n        </button>\n      )}\n\n      {/* Mobile: cart bottom sheet */}\n      <Sheet open={mobileCartOpen} onOpenChange={setMobileCartOpen}>\n        <SheetContent\n          side=",
+      "files": ["pages\\pos\\page.tsx"]
+    },
+    ">السلة</sheettitle>_<button_onclick={_=>_setmobilecartopen": {
+      "ar": ">السلة</SheetTitle>\n          <button\n            onClick={() => setMobileCartOpen(false)}\n            aria-label=",
+      "files": ["pages\\pos\\page.tsx"]
+    },
+    "رجوع": {
+      "ar": "رجوع",
+      "files": ["pages\\pos\\_components\\modals\\CustomerModal.tsx"]
+    },
+    "اختيار_عميل": {
+      "ar": "اختيار عميل",
+      "files": ["pages\\pos\\_components\\modals\\CustomerModal.tsx"]
+    },
+    "إضافة_عميل_جديد": {
+      "ar": "إضافة عميل جديد",
+      "files": ["pages\\pos\\_components\\modals\\CustomerModal.tsx"]
+    },
+    "ابحث_بالاسم_أو_رقم_الجوال": {
+      "ar": "ابحث بالاسم أو رقم الجوال",
+      "files": ["pages\\pos\\_components\\modals\\CustomerModal.tsx"]
+    },
+    ">جارٍ_البحث_</div>_</div>_list": {
+      "ar": ">جارٍ البحث…</div>\r\n          </div>\r\n        ) : list.length === 0 ? (\r\n          <div className=",
+      "files": ["pages\\pos\\_components\\modals\\CustomerModal.tsx"]
+    },
+    "لا_يوجد_عميل_بهذا_البحث": {
+      "ar": "لا يوجد عميل بهذا البحث.",
+      "files": ["pages\\pos\\_components\\modals\\CustomerModal.tsx"]
+    },
+    "لا_يوجد_عملاء_بعد": {
+      "ar": "لا يوجد عملاء بعد.",
+      "files": ["pages\\pos\\_components\\modals\\CustomerModal.tsx"]
+    },
+    ">{visits}_زيارة</div>_</div>_</button>_}": {
+      "ar": ">{visits} زيارة</div>\r\n                </div>\r\n              </button>\r\n            );\r\n          })\r\n        )}\r\n      </div>\r\n\r\n      <Btn\r\n        variant=",
+      "files": ["pages\\pos\\_components\\modals\\CustomerModal.tsx"]
+    },
+    "icon={<icons_plus_size={16}_/>}_style={{": {
+      "ar": "\r\n        icon={<Icons.Plus size={16} />}\r\n        style={{ marginTop: 12 }}\r\n        onClick={onAddNew}\r\n      >\r\n        إضافة عميل جديد\r\n      </Btn>\r\n    </>\r\n  );\r\n}\r\n\r\ninterface AddModeProps {\r\n  initialName: string;\r\n  initialPhone: string;\r\n  onCancel: () => void;\r\n  onCreate: (input: {\r\n    fullname: string;\r\n    phone?: string;\r\n    country?: string;\r\n  }) => Promise<void>;\r\n}\r\n\r\nconst EGYPT_ID = ",
+      "files": ["pages\\pos\\_components\\modals\\CustomerModal.tsx"]
+    },
+    "رقم_الجوال_يجب_أن_يحتوي": {
+      "ar": "رقم الجوال يجب أن يحتوي على أرقام فقط",
+      "files": ["pages\\pos\\_components\\modals\\CustomerModal.tsx"]
+    },
+    "رقم_الجوال_غير_صحيح_يجب": {
+      "ar": "رقم الجوال غير صحيح (يجب أن يكون بين 7 و 15 رقم)",
+      "files": ["pages\\pos\\_components\\modals\\CustomerModal.tsx"]
+    },
+    "اسم_العميل_مطلوب": {
+      "ar": "اسم العميل مطلوب",
+      "files": ["pages\\pos\\_components\\modals\\CustomerModal.tsx"]
+    },
+    "فشل_الإضافة": {
+      "ar": "فشل الإضافة",
+      "files": ["pages\\pos\\_components\\modals\\CustomerModal.tsx"]
+    },
+    "الاسم_الكامل": {
+      "ar": "الاسم الكامل",
+      "files": ["pages\\pos\\_components\\modals\\CustomerModal.tsx"]
+    },
+    "مثال_محمد_عبدالله": {
+      "ar": "مثال: محمد عبدالله",
+      "files": ["pages\\pos\\_components\\modals\\CustomerModal.tsx"]
+    },
+    ">_رقم_الجوال_</label>_<div": {
+      "ar": ">\r\n          رقم الجوال\r\n        </label>\r\n        <div className=",
+      "files": ["pages\\pos\\_components\\modals\\CustomerModal.tsx"]
+    },
+    "onclick={oncancel}>_إلغاء_</btn>_<btn_variant=": {
+      "ar": " onClick={onCancel}>\r\n          إلغاء\r\n        </Btn>\r\n        <Btn\r\n          variant=",
+      "files": ["pages\\pos\\_components\\modals\\CustomerModal.tsx"]
+    },
+    "جارٍ_الحفظ": {
+      "ar": "جارٍ الحفظ…",
+      "files": [
+        "pages\\pos\\_components\\modals\\CustomerModal.tsx",
+        "pages\\shift\\page.tsx"
+      ]
+    },
+    "حفظ_وربط_بالفاتورة": {
+      "ar": "حفظ وربط بالفاتورة",
+      "files": ["pages\\pos\\_components\\modals\\CustomerModal.tsx"]
+    },
+    ">تطبيق_خصم</div>_</div>_<div_classname=": {
+      "ar": ">تطبيق خصم</div>\n        </div>\n\n        <div className=",
+      "files": ["pages\\pos\\_components\\modals\\DiscountModal.tsx"]
+    },
+    "نسبة_%": {
+      "ar": "نسبة %",
+      "files": ["pages\\pos\\_components\\modals\\DiscountModal.tsx"]
+    },
+    "مبلغ_ثابت_ر_س": {
+      "ar": "مبلغ ثابت ر.س",
+      "files": ["pages\\pos\\_components\\modals\\DiscountModal.tsx"]
+    },
+    "مثال_10": {
+      "ar": "مثال: 10",
+      "files": ["pages\\pos\\_components\\modals\\DiscountModal.tsx"]
+    },
+    "مثال_25_00": {
+      "ar": "مثال: 25.00",
+      "files": ["pages\\pos\\_components\\modals\\DiscountModal.tsx"]
+    },
+    "full_onclick={_=>_{_onapply": {
+      "ar": "\n            full\n            onClick={() => {\n              onApply({ type, value: 0 });\n              onClose();\n            }}\n          >\n            إزالة الخصم\n          </Btn>\n          <Btn\n            variant=",
+      "files": ["pages\\pos\\_components\\modals\\DiscountModal.tsx"]
+    },
+    ">_ملاحظة_على_الفاتورة_</div>": {
+      "ar": ">\n            ملاحظة على الفاتورة\n          </div>\n        </div>\n        <textarea\n          value={text}\n          onChange={(e) => setText(e.target.value)}\n          rows={4}\n          placeholder=",
+      "files": ["pages\\pos\\_components\\modals\\NoteModal.tsx"]
+    },
+    "onclose_}}_>_إزالة_</btn>": {
+      "ar": ");\n              onClose();\n            }}\n          >\n            إزالة\n          </Btn>\n          <Btn\n            variant=",
+      "files": ["pages\\pos\\_components\\modals\\NoteModal.tsx"]
+    },
+    ">_إتمام_الدفع_</div>_<div": {
+      "ar": ">\r\n            إتمام الدفع\r\n          </div>\r\n          <div className=",
+      "files": ["pages\\pos\\_components\\modals\\PaymentModal.tsx"]
+    },
+    ">_اختر_طريقة_الدفع_المناسبة": {
+      "ar": ">\r\n            اختر طريقة الدفع المناسبة للعميل\r\n          </div>\r\n        </div>\r\n        <button\r\n          onClick={onClose}\r\n          disabled={stage === ",
+      "files": ["pages\\pos\\_components\\modals\\PaymentModal.tsx"]
+    },
+    ">_طريقة_الدفع_</div>_{payment_methods": {
+      "ar": ">\r\n              طريقة الدفع\r\n            </div>\r\n            {PAYMENT_METHODS.map((m) => {\r\n              const disabled = m.id === ",
+      "files": ["pages\\pos\\_components\\modals\\PaymentModal.tsx"]
+    },
+    ">الإجمالي_المستحق</div>_<div_classname=": {
+      "ar": ">الإجمالي المستحق</div>\r\n              <div className=",
+      "files": ["pages\\pos\\_components\\modals\\PaymentModal.tsx"]
+    },
+    ">ر_س</span>_</div>_</div>_{method": {
+      "ar": ">ر.س</span>\r\n              </div>\r\n            </div>\r\n\r\n            {method === ",
+      "files": ["pages\\pos\\_components\\modals\\PaymentModal.tsx"]
+    },
+    "الباقي_للعميل": {
+      "ar": "الباقي للعميل",
+      "files": ["pages\\pos\\_components\\modals\\PaymentModal.tsx"]
+    },
+    "المتبقي": {
+      "ar": "المتبقي",
+      "files": ["pages\\pos\\_components\\modals\\PaymentModal.tsx"]
+    },
+    "${fmtsar_change_}_ر_س": {
+      "ar": "${fmtSAR(change)} ر.س",
+      "files": ["pages\\pos\\_components\\modals\\PaymentModal.tsx"]
+    },
+    "${fmtsar_total_tenderednum_}_ر": {
+      "ar": "${fmtSAR(total - tenderedNum)} ر.س",
+      "files": ["pages\\pos\\_components\\modals\\PaymentModal.tsx"]
+    },
+    "أدخل_البطاقة_في_القارئ": {
+      "ar": "أدخل البطاقة في القارئ",
+      "files": ["pages\\pos\\_components\\modals\\PaymentModal.tsx"]
+    },
+    "قارئ_البطاقات_غير_متصل": {
+      "ar": "قارئ البطاقات غير متصل",
+      "files": ["pages\\pos\\_components\\modals\\PaymentModal.tsx"]
+    },
+    "<>سيتم_إرسال{": {
+      "ar": " ? (\r\n                      <>سيتم إرسال{",
+      "files": ["pages\\pos\\_components\\modals\\PaymentModal.tsx"]
+    },
+    "}_ر_س_للجهاز_عند": {
+      "ar": "}\r\n                        ر.س للجهاز عند تأكيد الدفع.\r\n                      </>\r\n                    ) : (\r\n                      ",
+      "files": ["pages\\pos\\_components\\modals\\PaymentModal.tsx"]
+    },
+    ">امسح_برمز_qr_من_تطبيق": {
+      "ar": ">امسح برمز QR من تطبيق المحفظة الرقمية</div>\r\n              </div>\r\n            )}\r\n\r\n            {method === ",
+      "files": ["pages\\pos\\_components\\modals\\PaymentModal.tsx"]
+    },
+    ">_المبلغ_المدفوع_بالبطاقة_</div>": {
+      "ar": ">\r\n                    المبلغ المدفوع بالبطاقة\r\n                  </div>\r\n                  <input\r\n                    className=",
+      "files": ["pages\\pos\\_components\\modals\\PaymentModal.tsx"]
+    },
+    ">المتبقي_نقداً</span>_<span_classname=": {
+      "ar": ">المتبقي نقداً</span>\r\n                  <span className=",
+      "files": ["pages\\pos\\_components\\modals\\PaymentModal.tsx"]
+    },
+    ">_{fmtsar_splitremaining_}_ر": {
+      "ar": ">\r\n                    {fmtSAR(splitRemaining)} ر.س\r\n                  </span>\r\n                </div>\r\n                <div className=",
+      "files": ["pages\\pos\\_components\\modals\\PaymentModal.tsx"]
+    },
+    ">_أدخل_أولاً_مبلغ_البطاقة": {
+      "ar": ">\r\n                  أدخل أولاً مبلغ البطاقة. بعد التأكيد ستظهر شاشة لاستلام النقدي.\r\n                </div>\r\n              </div>\r\n            )}\r\n\r\n            <div className=",
+      "files": ["pages\\pos\\_components\\modals\\PaymentModal.tsx"]
+    },
+    "full_disabled={_canconfirm}_onclick={handlepay}_icon={<icons": {
+      "ar": "\r\n              full\r\n              disabled={!canConfirm}\r\n              onClick={handlePay}\r\n              icon={<Icons.Check size={18} />}\r\n              style={{ marginTop: 12 }}\r\n            >\r\n              تأكيد الدفع\r\n            </Btn>\r\n          </div>\r\n        </div>\r\n      )}\r\n\r\n      {stage === ",
+      "files": ["pages\\pos\\_components\\modals\\PaymentModal.tsx"]
+    },
+    "جاري_معالجة_الدفع_بالبطاقة": {
+      "ar": "جاري معالجة الدفع بالبطاقة...",
+      "files": ["pages\\pos\\_components\\modals\\PaymentModal.tsx"]
+    },
+    "جاري_معالجة_الدفعة": {
+      "ar": "جاري معالجة الدفعة...",
+      "files": ["pages\\pos\\_components\\modals\\PaymentModal.tsx"]
+    },
+    "يرجى_عدم_سحب_البطاقة": {
+      "ar": "يرجى عدم سحب البطاقة",
+      "files": ["pages\\pos\\_components\\modals\\PaymentModal.tsx"]
+    },
+    "تأكيد_العملية": {
+      "ar": "تأكيد العملية",
+      "files": ["pages\\pos\\_components\\modals\\PaymentModal.tsx"]
+    },
+    ">تم_الدفع_بنجاح</div>_{authcode_&&": {
+      "ar": ">تم الدفع بنجاح</div>\r\n            {authCode && (\r\n              <div className=",
+      "files": ["pages\\pos\\_components\\modals\\PaymentModal.tsx"]
+    },
+    ">_رمز_التفويض_<span_classname=": {
+      "ar": ">\r\n                رمز التفويض: <span className=",
+      "files": ["pages\\pos\\_components\\modals\\PaymentModal.tsx"]
+    },
+    "بطاقة": {
+      "ar": "بطاقة",
+      "files": ["pages\\pos\\_components\\modals\\ReceiptModal.tsx"]
+    },
+    "مقسّم": {
+      "ar": "مقسّم",
+      "files": ["pages\\pos\\_components\\modals\\ReceiptModal.tsx"]
+    },
+    ">تم_البيع</div>_<div_classname=": {
+      "ar": ">تم البيع</div>\r\n              <div className=",
+      "files": ["pages\\pos\\_components\\modals\\ReceiptModal.tsx"]
+    },
+    ">الإيصال</div>_<btn_icon={<icons_printer_size={16}": {
+      "ar": ">الإيصال</div>\r\n          <Btn\r\n            icon={<Icons.Printer size={16} />}\r\n            onClick={() => receiptRef.current?.print()}\r\n          >\r\n            طباعة\r\n          </Btn>\r\n          {/*\r\n          <Btn icon={<Icons.Phone size={16} />}>إرسال SMS</Btn>\r\n          <Btn icon={<Icons.Note size={16} />}>إرسال بالبريد</Btn>\r\n          */}\r\n\r\n          <div className=",
+      "files": ["pages\\pos\\_components\\modals\\ReceiptModal.tsx"]
+    },
+    ">ر_س</span>_</div>_}_</div>": {
+      "ar": ">ر.س</span>\n              </div>\n            )}\n          </div>\n          <button\n            onClick={handleClose}\n            className=",
+      "files": ["pages\\pos\\_components\\modals\\VariantModal.tsx"]
+    },
+    ">_لا_توجد_خيارات_متاحة": {
+      "ar": ">\n            لا توجد خيارات متاحة\n          </div>\n        ) : (\n          <div className=",
+      "files": ["pages\\pos\\_components\\modals\\VariantModal.tsx"]
+    },
+    ">ر_س</span>_</div>_</div>_{matchingvariant": {
+      "ar": ">ر.س</span>\n                </div>\n              </div>\n              {matchingVariant.quantity != null && (\n                <div\n                  className={cn(\n                    ",
+      "files": ["pages\\pos\\_components\\modals\\VariantModal.tsx"]
+    },
+    "نفد_المخزون": {
+      "ar": "نفد المخزون",
+      "files": ["pages\\pos\\_components\\modals\\VariantModal.tsx"]
+    },
+    "${availablestock}_متبقي": {
+      "ar": "${availableStock} متبقي",
+      "files": ["pages\\pos\\_components\\modals\\VariantModal.tsx"]
+    },
+    ">_{cartqty}_في_الفاتورة_حالياً": {
+      "ar": ">\n                {cartQty} في الفاتورة حالياً\n              </div>\n            )}\n          </div>\n        )}\n\n        <div className=",
+      "files": ["pages\\pos\\_components\\modals\\VariantModal.tsx"]
+    },
+    "onclick={handleclose}>_إلغاء_</btn>_<btn_variant=": {
+      "ar": " onClick={handleClose}>\n            إلغاء\n          </Btn>\n          <Btn\n            variant=",
+      "files": ["pages\\pos\\_components\\modals\\VariantModal.tsx"]
+    },
+    ">_{variants_length}_متغير{variants_length": {
+      "ar": ">\n              {variants.length} متغير{variants.length !== 1 ? ",
+      "files": ["pages\\pos\\_components\\modals\\VariantsDrawer.tsx"]
+    },
+    ">_لا_توجد_متغيرات_متاحة": {
+      "ar": ">\n            لا توجد متغيرات متاحة\n          </div>\n        ) : (\n          <div className=",
+      "files": ["pages\\pos\\_components\\modals\\VariantsDrawer.tsx"]
+    },
+    ">_نفدت_</span>_}_</div>": {
+      "ar": ">\n                        نفدت\n                      </span>\n                    )}\n                  </div>\n\n                  <div className=",
+      "files": ["pages\\pos\\_components\\modals\\VariantsDrawer.tsx"]
+    },
+    ">_ر_س_</span>_</span>": {
+      "ar": ">\n                        ر.س\n                      </span>\n                    </span>\n                    <span\n                      className={cn(\n                        ",
+      "files": ["pages\\pos\\_components\\modals\\VariantsDrawer.tsx"]
+    },
+    "${remaining}_متبقي": {
+      "ar": "${remaining} متبقي",
+      "files": ["pages\\pos\\_components\\modals\\VariantsDrawer.tsx"]
+    },
+    "فئات_المنتجات": {
+      "ar": "فئات المنتجات",
+      "files": ["pages\\pos\\_components\\ProductsArea.tsx"]
+    },
+    "جميع_الخيارات_نفدت_من_المخزون": {
+      "ar": "جميع الخيارات نفدت من المخزون",
+      "files": ["pages\\pos\\_components\\ProductsArea.tsx"]
+    },
+    ">_نفد_المخزون_</span>_}": {
+      "ar": ">\r\n          نفد المخزون\r\n        </span>\r\n      )}\r\n      {hasVariants && !oos && (\r\n        <span className=",
+      "files": ["pages\\pos\\_components\\ProductsArea.tsx"]
+    },
+    "متوفر_بمتغيرات": {
+      "ar": "متوفر بمتغيرات",
+      "files": ["pages\\pos\\_components\\ProductsArea.tsx"]
+    },
+    "${stock}_بالمخزن": {
+      "ar": "${stock} بالمخزن",
+      "files": ["pages\\pos\\_components\\ProductsArea.tsx"]
+    },
+    "المنتج_غير_موجود": {
+      "ar": "المنتج غير موجود",
+      "files": ["pages\\pos\\_components\\ProductsArea.tsx"]
+    },
+    "الباركود": {
+      "ar": "الباركود ",
+      "files": ["pages\\pos\\_components\\ProductsArea.tsx"]
+    },
+    "تمت_الإضافة": {
+      "ar": "تمت الإضافة",
+      "files": ["pages\\pos\\_components\\ProductsArea.tsx"]
+    },
+    ">جارٍ_تحميل_المنتجات_</div>_</div>": {
+      "ar": ">جارٍ تحميل المنتجات…</div>\r\n            </div>\r\n          ) : error ? (\r\n            <div className=",
+      "files": ["pages\\pos\\_components\\ProductsArea.tsx"]
+    },
+    ">_تعذّر_تحميل_المنتجات_</div>": {
+      "ar": ">\r\n                تعذّر تحميل المنتجات\r\n              </div>\r\n              <div className=",
+      "files": ["pages\\pos\\_components\\ProductsArea.tsx"]
+    },
+    "icon={<icons_refresh_size={14}_/>}_onclick={onreload}": {
+      "ar": "\r\n                  icon={<Icons.Refresh size={14} />}\r\n                  onClick={onReload}\r\n                >\r\n                  إعادة المحاولة\r\n                </Btn>\r\n              )}\r\n            </div>\r\n          ) : products.length === 0 ? (\r\n            <div className=",
+      "files": ["pages\\pos\\_components\\ProductsArea.tsx"]
+    },
+    ">_لا_توجد_منتجات_مطابقة": {
+      "ar": ">\r\n              لا توجد منتجات مطابقة. جرّب مصطلح بحث آخر أو غيّر التصنيف.\r\n            </div>\r\n          ) : (\r\n            <div\r\n              className={\r\n                density === ",
+      "files": ["pages\\pos\\_components\\ProductsArea.tsx"]
+    },
+    ">_الفاتورة_الحالية_</div>_<div": {
+      "ar": ">\n            الفاتورة الحالية\n          </div>\n          <div className=",
+      "files": ["pages\\pos\\_components\\TicketPanel.tsx"]
+    },
+    "حفظ_الفاتورة": {
+      "ar": "حفظ الفاتورة",
+      "files": ["pages\\pos\\_components\\TicketPanel.tsx"]
+    },
+    ">_<icons_pause_size={14}_/>": {
+      "ar": "\n        >\n          <Icons.Pause size={14} /> تعليق\n        </button>\n        <button\n          onClick={onClear}\n          disabled={linesEmpty}\n          title=",
+      "files": ["pages\\pos\\_components\\TicketPanel.tsx"]
+    },
+    "}_{_customer_ordercount_0": {
+      "ar": "}\n                {(customer.orderCount ?? 0) > 0 && (\n                  <span> • {customer.orderCount} زيارة</span>\n                )}\n              </div>\n            </>\n          ) : (\n            <>\n              <div className=",
+      "files": ["pages\\pos\\_components\\TicketPanel.tsx"]
+    },
+    ">إضافة_عميل</div>_<div_classname=": {
+      "ar": ">إضافة عميل</div>\n              <div className=",
+      "files": ["pages\\pos\\_components\\TicketPanel.tsx"]
+    },
+    ">_ربط_الفاتورة_برقم_جوال": {
+      "ar": ">\n                ربط الفاتورة برقم جوال أو حساب\n              </div>\n            </>\n          )}\n        </div>\n        {customer ? (\n          <button\n            onClick={(e) => {\n              e.stopPropagation();\n              onClearCustomer?.();\n            }}\n            className=",
+      "files": ["pages\\pos\\_components\\TicketPanel.tsx"]
+    },
+    "إزالة_العميل": {
+      "ar": "إزالة العميل",
+      "files": ["pages\\pos\\_components\\TicketPanel.tsx"]
+    },
+    "حذف": {
+      "ar": "حذف",
+      "files": ["pages\\pos\\_components\\TicketPanel.tsx"]
+    },
+    ">_ر_س_</span>_</div>": {
+      "ar": ">\n                ر.س\n              </span>\n            </div>\n            <div className=",
+      "files": ["pages\\pos\\_components\\TicketPanel.tsx"]
+    },
+    "}_>_ر_س_</span>": {
+      "ar": ",\n            )}\n          >\n            ر.س\n          </span>\n        )}\n      </span>\n    </div>\n  );\n}\n\ninterface TicketPanelProps {\n  posHandel: string;\n  lines: CartLine[];\n  customer: Customer | null;\n  onQty: (id: string, qty: number) => void;\n  onRemove: (id: string) => void;\n  onPark: () => void;\n  onClear: () => void;\n  onPickCustomer: () => void;\n  onClearCustomer?: () => void;\n  onOpenDiscount: () => void;\n  onOpenNote: () => void;\n  discount: Discount;\n  note: string;\n  parkedCarts: ParkedCart[];\n  onUnpark: (id: string) => void;\n  onDeleteParked: (id: string) => void;\n  totals: Totals;\n  priceLoading?: boolean;\n  onCheckout: () => void;\n  showDrawerStatus: boolean;\n  /** When true the panel sits on the LEFT of the products grid (drag-right → wider).\n   *  When false (default) the panel sits on the RIGHT (drag-left → wider). */\n  isTicketLeft?: boolean;\n  /** When true the panel fills its parent (mobile sheet). Disables fixed width and drag handle. */\n  embedded?: boolean;\n  /** Whether a shift is currently open. Disables checkout when false. */\n  shiftOpen?: boolean;\n}\n\nexport function TicketPanel({\n  posHandel,\n  lines,\n  customer,\n  onQty,\n  onRemove,\n  onPark,\n  onClear,\n  onPickCustomer,\n  onClearCustomer,\n  onOpenDiscount,\n  onOpenNote,\n  discount,\n  note,\n  parkedCarts,\n  onUnpark,\n  onDeleteParked,\n  totals,\n  priceLoading,\n  onCheckout,\n  showDrawerStatus,\n  isTicketLeft = false,\n  embedded = false,\n  shiftOpen = true,\n}: TicketPanelProps) {\n  const [parkedOpen, setParkedOpen] = useState(false);\n  const empty = lines.length === 0;\n  const hwPrinter = useHardware((s) => s.printerConnection);\n  const hwDrawer = useHardware((s) => s.drawerState);\n  const width = useLayout((s) => s.ticketWidth);\n  const setTicketWidth = useLayout((s) => s.setTicketWidth);\n\n  const dragState = useRef<{ startX: number; startWidth: number } | null>(null);\n  const [dragging, setDragging] = useState(false);\n  const [hoverHandle, setHoverHandle] = useState(false);\n  const railVisible = dragging || hoverHandle;\n\n  const onDragMove = useCallback(\n    (e: PointerEvent) => {\n      const s = dragState.current;\n      if (!s) return;\n      const delta = e.clientX - s.startX;\n      const next = isTicketLeft ? s.startWidth + delta : s.startWidth - delta;\n      setTicketWidth(next);\n    },\n    [isTicketLeft, setTicketWidth],\n  );\n\n  /* eslint-disable react-hooks/immutability */\n  const onDragEnd = useCallback(() => {\n    dragState.current = null;\n    setDragging(false);\n    document.body.style.cursor = ",
+      "files": ["pages\\pos\\_components\\TicketPanel.tsx"]
+    },
+    "اسحب_لتغيير_عرض_لوحة_الطلب": {
+      "ar": "اسحب لتغيير عرض لوحة الطلب",
+      "files": ["pages\\pos\\_components\\TicketPanel.tsx"]
+    },
+    ">الفاتورة_فارغة</div>_<div_classname=": {
+      "ar": ">الفاتورة فارغة</div>\n            <div className=",
+      "files": ["pages\\pos\\_components\\TicketPanel.tsx"]
+    },
+    ">_ابدأ_بإضافة_منتج_من": {
+      "ar": ">\n              ابدأ بإضافة منتج من الشبكة، أو امسح الباركود، أو ابحث برمز SKU.\n            </div>\n          </div>\n        ) : (\n          <AnimatePresence initial={false}>\n            {lines.map((l) => (\n              <LineItem key={l.id} line={l} onQty={onQty} onRemove={onRemove} />\n            ))}\n          </AnimatePresence>\n        )}\n      </div>\n\n      <div className=",
+      "files": ["pages\\pos\\_components\\TicketPanel.tsx"]
+    },
+    "icon={<icons_discount_size={14}_/>}_onclick={onopendiscount}": {
+      "ar": "\n          icon={<Icons.Discount size={14} />}\n          onClick={onOpenDiscount}\n          disabled={empty}\n        >\n          خصم\n          {discount.value > 0 && (\n            <span className=",
+      "files": ["pages\\pos\\_components\\TicketPanel.tsx"]
+    },
+    "icon={<icons_note_size={14}_/>}_onclick={onopennote}": {
+      "ar": "\n          icon={<Icons.Note size={14} />}\n          onClick={onOpenNote}\n          disabled={empty}\n        >\n          ملاحظة\n          {note && <span className=",
+      "files": ["pages\\pos\\_components\\TicketPanel.tsx"]
+    },
+    "icon={<icons_layers_size={14}_/>}_disabled={parkedcarts": {
+      "ar": "\n              icon={<Icons.Layers size={14} />}\n              disabled={parkedCarts.length === 0}\n            >\n              المعلّقة\n              <span className=",
+      "files": ["pages\\pos\\_components\\TicketPanel.tsx"]
+    },
+    ">_الفواتير_المعلّقة_</span>_<span": {
+      "ar": ">\n                الفواتير المعلّقة\n              </span>\n              <span className=",
+      "files": ["pages\\pos\\_components\\TicketPanel.tsx"]
+    },
+    ">_لا_توجد_فواتير_معلّقة": {
+      "ar": ">\n                لا توجد فواتير معلّقة\n              </div>\n            ) : (\n              <div className=",
+      "files": ["pages\\pos\\_components\\TicketPanel.tsx"]
+    },
+    ">_{itemcount}_قطعة_·_{fmtsar": {
+      "ar": ">\n                          {itemCount} قطعة · {fmtSAR(subtotal)} ر.س · {time}\n                        </div>\n                      </div>\n                      <button\n                        onClick={() => {\n                          onUnpark(pc.id);\n                          setParkedOpen(false);\n                        }}\n                        className=",
+      "files": ["pages\\pos\\_components\\TicketPanel.tsx"]
+    },
+    "استرجاع": {
+      "ar": "استرجاع",
+      "files": ["pages\\pos\\_components\\TicketPanel.tsx"]
+    },
+    "المجموع_الفرعي": {
+      "ar": "المجموع الفرعي",
+      "files": ["pages\\pos\\_components\\TicketPanel.tsx"]
+    },
+    "الخصم": {
+      "ar": "الخصم",
+      "files": ["pages\\pos\\_components\\TicketPanel.tsx"]
+    },
+    "ثابت": {
+      "ar": "ثابت",
+      "files": ["pages\\pos\\_components\\TicketPanel.tsx"]
+    },
+    "ضريبة_القيمة_المضافة": {
+      "ar": "ضريبة القيمة المضافة",
+      "files": ["pages\\pos\\_components\\TicketPanel.tsx"]
+    },
+    ">_{totals_itemcount}_قطعة_·": {
+      "ar": ">\n            {totals.itemCount} قطعة · {lines.length} أصناف\n          </div>\n        </div>\n\n        <div\n          className={cn(\n            ",
+      "files": ["pages\\pos\\_components\\TicketPanel.tsx"]
+    },
+    ">_لا_توجد_وردية_مفتوحة": {
+      "ar": ">\n              لا توجد وردية مفتوحة. يرجى فتح وردية من شاشة الورديات قبل بدء البيع.\n            </div>\n          ) : null}\n          <Btn\n            variant=",
+      "files": ["pages\\pos\\_components\\TicketPanel.tsx"]
+    },
+    "full_disabled={empty_||_shiftopen}_onclick={oncheckout}": {
+      "ar": "\n            full\n            disabled={empty || !shiftOpen}\n            onClick={onCheckout}\n            iconRight={<Icons.ArrowLeft size={20} />}\n          >\n            الدفع\n            <span className=",
+      "files": ["pages\\pos\\_components\\TicketPanel.tsx"]
+    },
+    ">·_{fmtsar_totals_total_}": {
+      "ar": ">· {fmtSAR(totals.total)} ر.س</span>\n          </Btn>\n          {showDrawerStatus && (\n            <div className=",
+      "files": ["pages\\pos\\_components\\TicketPanel.tsx"]
+    },
+    "الدرج_مفتوح": {
+      "ar": "الدرج: مفتوح",
+      "files": ["pages\\pos\\_components\\TicketPanel.tsx"]
+    },
+    "الدرج_مغلق": {
+      "ar": "الدرج: مغلق",
+      "files": ["pages\\pos\\_components\\TicketPanel.tsx"]
+    },
+    "الطابعة_جاهزة": {
+      "ar": "الطابعة: جاهزة",
+      "files": ["pages\\pos\\_components\\TicketPanel.tsx"]
+    },
+    ">f9_للدفع</span>_</div>_}_</div>": {
+      "ar": ">F9 للدفع</span>\n            </div>\n          )}\n        </div>\n\n        {priceLoading && (\n          <div className=",
+      "files": ["pages\\pos\\_components\\TicketPanel.tsx"]
+    },
+    "الأجهزة": {
+      "ar": "الأجهزة",
+      "files": ["pages\\settings\\page.tsx"]
+    },
+    "الإيصال": {
+      "ar": "الإيصال",
+      "files": ["pages\\settings\\page.tsx"]
+    },
+    "العرض": {
+      "ar": "العرض",
+      "files": ["pages\\settings\\page.tsx"]
+    },
+    "الاختصارات": {
+      "ar": "الاختصارات",
+      "files": ["pages\\settings\\page.tsx"]
+    },
+    "عن_النظام": {
+      "ar": "عن النظام",
+      "files": ["pages\\settings\\page.tsx"]
+    },
+    "إعدادات_الجهاز": {
+      "ar": "إعدادات الجهاز",
+      "files": ["pages\\settings\\page.tsx"]
+    },
+    "إعدادات_هذا_الجهاز_فقط_—": {
+      "ar": "إعدادات هذا الجهاز فقط — الإدارة الكاملة في لوحة التحكم",
+      "files": ["pages\\settings\\page.tsx"]
+    },
+    ">_<icons_external_size={16}_/>": {
+      "ar": "\r\n          >\r\n            <Icons.External size={16} />\r\n            إدارة المتجر\r\n            <span className=",
+      "files": ["pages\\settings\\page.tsx"]
+    },
+    "الخادم_المحلي_9100": {
+      "ar": "الخادم المحلي (9100)",
+      "files": ["pages\\settings\\page.tsx"]
+    },
+    "${modelabel}_·_متصل": {
+      "ar": "${modeLabel} · متصل",
+      "files": ["pages\\settings\\page.tsx"]
+    },
+    "${modelabel}_·_غير_متصل": {
+      "ar": "${modeLabel} · غير متصل",
+      "files": ["pages\\settings\\page.tsx"]
+    },
+    "طريقة_الاتصال": {
+      "ar": "طريقة الاتصال",
+      "files": ["pages\\settings\\page.tsx"]
+    },
+    "وضع_الاتصال": {
+      "ar": "وضع الاتصال",
+      "files": ["pages\\settings\\page.tsx"]
+    },
+    "يتصل_عبر_خادم_node_js": {
+      "ar": "يتصل عبر خادم Node.js المحلي (منفذ 9100)",
+      "files": ["pages\\settings\\page.tsx"]
+    },
+    "يتصل_مباشرة_عبر_webusb_من": {
+      "ar": "يتصل مباشرة عبر WebUSB من المتصفح",
+      "files": ["pages\\settings\\page.tsx"]
+    },
+    "الأجهزة_المتصلة": {
+      "ar": "الأجهزة المتصلة",
+      "files": ["pages\\settings\\page.tsx"]
+    },
+    "طابعة_الإيصالات": {
+      "ar": "طابعة الإيصالات",
+      "files": ["pages\\settings\\page.tsx"]
+    },
+    ">webusb_غير_متاح</span>_connected_<btn": {
+      "ar": ">WebUSB غير متاح</span>\r\n            ) : connected ? (\r\n              <Btn size=",
+      "files": ["pages\\settings\\page.tsx"]
+    },
+    "onclick={disconnect}>_فصل_</btn>_<btn_size=": {
+      "ar": " onClick={disconnect}>\r\n                فصل\r\n              </Btn>\r\n            ) : (\r\n              <Btn size=",
+      "files": ["pages\\settings\\page.tsx"]
+    },
+    "onclick={connect}>_اتصال_</btn>_}_/>": {
+      "ar": " onClick={connect}>\r\n                اتصال\r\n              </Btn>\r\n            )\r\n          }\r\n        />\r\n        <Row\r\n          icon={<Icons.Card size={18} />}\r\n          title=",
+      "files": ["pages\\settings\\page.tsx"]
+    },
+    "متصل_·_محاكاة": {
+      "ar": "متصل · محاكاة",
+      "files": ["pages\\settings\\page.tsx"]
+    },
+    "غير_متصل_·_محاكاة": {
+      "ar": "غير متصل · محاكاة",
+      "files": ["pages\\settings\\page.tsx"]
+    },
+    "درج_النقدية": {
+      "ar": "درج النقدية",
+      "files": ["pages\\settings\\page.tsx"]
+    },
+    "مفتوح": {
+      "ar": "مفتوح",
+      "files": ["pages\\settings\\page.tsx"]
+    },
+    "متصل_عبر_الطابعة": {
+      "ar": "متصل عبر الطابعة",
+      "files": ["pages\\settings\\page.tsx"]
+    },
+    "بحاجة_لاتصال_الطابعة": {
+      "ar": "بحاجة لاتصال الطابعة",
+      "files": ["pages\\settings\\page.tsx"]
+    },
+    "إغلاق": {
+      "ar": "إغلاق",
+      "files": ["pages\\settings\\page.tsx"]
+    },
+    "فتح": {
+      "ar": "فتح",
+      "files": ["pages\\settings\\page.tsx"]
+    },
+    "قارئ_الباركود": {
+      "ar": "قارئ الباركود",
+      "files": ["pages\\settings\\page.tsx"]
+    },
+    "مفعل_·_hid": {
+      "ar": "مفعل · HID",
+      "files": ["pages\\settings\\page.tsx"]
+    },
+    "معطل": {
+      "ar": "معطل",
+      "files": ["pages\\settings\\page.tsx"]
+    },
+    "ميزان_رقمي": {
+      "ar": "ميزان رقمي",
+      "files": ["pages\\settings\\page.tsx"]
+    },
+    "مستقر": {
+      "ar": "مستقر",
+      "files": ["pages\\settings\\page.tsx"]
+    },
+    "غير_مستقر": {
+      "ar": "غير مستقر",
+      "files": ["pages\\settings\\page.tsx"]
+    },
+    "onclick={disconnectscale}>_فصل_</btn>_<btn_size=": {
+      "ar": " onClick={disconnectScale}>\r\n                فصل\r\n              </Btn>\r\n            ) : (\r\n              <Btn\r\n                size=",
+      "files": ["pages\\settings\\page.tsx"]
+    },
+    "الميزان_الرقمي_يحتاج_وضع_الخادم": {
+      "ar": "الميزان الرقمي يحتاج وضع الخادم المحلي",
+      "files": ["pages\\settings\\page.tsx"]
+    },
+    "جاري": {
+      "ar": "جاري...",
+      "files": ["pages\\settings\\page.tsx"]
+    },
+    "اتصال": {
+      "ar": "اتصال",
+      "files": ["pages\\settings\\page.tsx"]
+    },
+    "اختبار_الأجهزة": {
+      "ar": "اختبار الأجهزة",
+      "files": ["pages\\settings\\page.tsx"]
+    },
+    "طباعة_اختبارية": {
+      "ar": "طباعة اختبارية",
+      "files": ["pages\\settings\\page.tsx"]
+    },
+    "فتح_الدرج": {
+      "ar": "فتح الدرج",
+      "files": ["pages\\settings\\page.tsx"]
+    },
+    "icon={<icons_card_size={14}_/>}_disabled>": {
+      "ar": " icon={<Icons.Card size={14} />} disabled>\r\n            قيد التطوير\r\n          </Btn>\r\n        </div>\r\n        {!supported && (\r\n          <div className=",
+      "files": ["pages\\settings\\page.tsx"]
+    },
+    ">_webusb_غير_مدعوم_في": {
+      "ar": ">\r\n            WebUSB غير مدعوم في هذا المتصفح. استخدم Chrome أو Edge على localhost أو HTTPS.\r\n          </div>\r\n        )}\r\n      </SectionCard>\r\n    </>\r\n  );\r\n}\r\n\r\ninterface FieldProps {\r\n  label: string;\r\n  hint?: string;\r\n  children: ReactNode;\r\n  full?: boolean;\r\n}\r\n\r\nfunction Field({ label, hint, children, full }: FieldProps) {\r\n  return (\r\n    <label className={cn(",
+      "files": ["pages\\settings\\page.tsx"]
+    },
+    "إعدادات_الإيصال": {
+      "ar": "إعدادات الإيصال",
+      "files": ["pages\\settings\\page.tsx"]
+    },
+    "حجم_ورقة_الإيصال": {
+      "ar": "حجم ورقة الإيصال",
+      "files": ["pages\\settings\\page.tsx"]
+    },
+    ">58_مم</option>_<option_value=": {
+      "ar": ">58 مم</option>\r\n            <option value=",
+      "files": ["pages\\settings\\page.tsx"]
+    },
+    ">80_مم</option>_</select>_</field>_<field": {
+      "ar": ">80 مم</option>\r\n          </select>\r\n        </Field>\r\n        <Field label=",
+      "files": ["pages\\settings\\page.tsx"]
+    },
+    ">طباعة_الشعار</span>_</div>_<div_classname=": {
+      "ar": ">طباعة الشعار</span>\r\n        </div>\r\n        <div className=",
+      "files": ["pages\\settings\\page.tsx"]
+    },
+    ">_طباعة_qr_الفاتورة_الإلكترونية": {
+      "ar": ">\r\n            طباعة QR الفاتورة الإلكترونية\r\n          </span>\r\n        </div>\r\n        <div className=",
+      "files": ["pages\\settings\\page.tsx"]
+    },
+    ">طباعة_الباركود</span>_</div>_<div_classname=": {
+      "ar": ">طباعة الباركود</span>\r\n        </div>\r\n        <div className=",
+      "files": ["pages\\settings\\page.tsx"]
+    },
+    ">_طباعة_تلقائية_بعد_كل": {
+      "ar": ">\r\n            طباعة تلقائية بعد كل عملية\r\n          </span>\r\n        </div>\r\n        <div className=",
+      "files": ["pages\\settings\\page.tsx"]
+    },
+    ">_إرسال_نسخة_sms_تلقائياً": {
+      "ar": ">\r\n            إرسال نسخة SMS تلقائياً للعملاء\r\n          </span>\r\n        </div>\r\n      </div>\r\n      <div className=",
+      "files": ["pages\\settings\\page.tsx"]
+    },
+    ">_محتوى_الإيصال_الشعار_نص": {
+      "ar": ">\r\n          محتوى الإيصال (الشعار، نص الترويسة والتذييل، الرقم الضريبي) يُدار من\r\n          <a\r\n            href=",
+      "files": ["pages\\settings\\page.tsx"]
+    },
+    ">_لوحة_التحكم_↗_</a>": {
+      "ar": "\r\n          >\r\n            لوحة التحكم ↗\r\n          </a>\r\n        </div>\r\n      </div>\r\n    </SectionCard>\r\n  );\r\n}\r\n\r\nfunction DisplaySection() {\r\n  const {\r\n    lang,\r\n    theme,\r\n    showShortcuts,\r\n    soundAdd,\r\n    soundPay,\r\n    singleCashierMode,\r\n    setLang,\r\n    setTheme,\r\n    setShowShortcuts,\r\n    setSoundAdd,\r\n    setSoundPay,\r\n    setSingleCashierMode,\r\n  } = useSettings();\r\n\r\n  return (\r\n    <SectionCard title=",
+      "files": ["pages\\settings\\page.tsx"]
+    },
+    "اللغة": {
+      "ar": "اللغة",
+      "files": ["pages\\settings\\page.tsx"]
+    },
+    ">العربية</option>_<option_value=": {
+      "ar": ">العربية</option>\r\n            <option value=",
+      "files": ["pages\\settings\\page.tsx"]
+    },
+    "السمة": {
+      "ar": "السمة",
+      "files": ["pages\\settings\\page.tsx"]
+    },
+    ">فاتح</option>_<option_value=": {
+      "ar": ">فاتح</option>\r\n            <option value=",
+      "files": ["pages\\settings\\page.tsx"]
+    },
+    ">حسب_النظام</option>_<option_value=": {
+      "ar": ">حسب النظام</option>\r\n            <option value=",
+      "files": ["pages\\settings\\page.tsx"]
+    },
+    ">داكن</option>_</select>_</field>_</div>_<div": {
+      "ar": ">داكن</option>\r\n          </select>\r\n        </Field>\r\n      </div>\r\n      <div className=",
+      "files": ["pages\\settings\\page.tsx"]
+    },
+    ">_إظهار_اختصارات_لوحة_المفاتيح": {
+      "ar": ">\r\n            إظهار اختصارات لوحة المفاتيح\r\n          </span>\r\n        </div>\r\n        <div className=",
+      "files": ["pages\\settings\\page.tsx"]
+    },
+    ">صوت_عند_إضافة_منتج</span>_</div>": {
+      "ar": ">صوت عند إضافة منتج</span>\r\n        </div>\r\n        <div className=",
+      "files": ["pages\\settings\\page.tsx"]
+    },
+    ">صوت_عند_نجاح_الدفع</span>_</div>": {
+      "ar": ">صوت عند نجاح الدفع</span>\r\n        </div>\r\n        <div className=",
+      "files": ["pages\\settings\\page.tsx"]
+    },
+    ">_وضع_الكاشير_الواحد_تكبير": {
+      "ar": ">\r\n            وضع الكاشير الواحد (تكبير العناصر)\r\n          </span>\r\n        </div>\r\n      </div>\r\n    </SectionCard>\r\n  );\r\n}\r\n\r\nfunction ShortcutsSection() {\r\n  const list = [\r\n    { k: ",
+      "files": ["pages\\settings\\page.tsx"]
+    },
+    "تنقّل_بين_التصنيفات": {
+      "ar": "تنقّل بين التصنيفات",
+      "files": ["pages\\settings\\page.tsx"]
+    },
+    "تركيز_شريط_البحث": {
+      "ar": "تركيز شريط البحث",
+      "files": ["pages\\settings\\page.tsx"]
+    },
+    "فتح_شاشة_الدفع": {
+      "ar": "فتح شاشة الدفع",
+      "files": ["pages\\settings\\page.tsx"]
+    },
+    "إضافة_عميل_للفاتورة": {
+      "ar": "إضافة عميل للفاتورة",
+      "files": ["pages\\settings\\page.tsx"]
+    },
+    "تطبيق_خصم": {
+      "ar": "تطبيق خصم",
+      "files": ["pages\\settings\\page.tsx"]
+    },
+    "إغلاق_النوافذ": {
+      "ar": "إغلاق النوافذ",
+      "files": ["pages\\settings\\page.tsx"]
+    },
+    "تعليق_الفاتورة": {
+      "ar": "تعليق الفاتورة",
+      "files": ["pages\\settings\\page.tsx"]
+    },
+    "بيع_جديد": {
+      "ar": "بيع جديد",
+      "files": ["pages\\settings\\page.tsx"]
+    },
+    "إرجاع_آخر_فاتورة": {
+      "ar": "إرجاع آخر فاتورة",
+      "files": ["pages\\settings\\page.tsx"]
+    },
+    "اختصارات_لوحة_المفاتيح": {
+      "ar": "اختصارات لوحة المفاتيح",
+      "files": ["pages\\settings\\page.tsx"]
+    },
+    "الآن": {
+      "ar": "الآن",
+      "files": ["pages\\settings\\page.tsx"]
+    },
+    "منذ_أقل_من_دقيقة": {
+      "ar": "منذ أقل من دقيقة",
+      "files": ["pages\\settings\\page.tsx"]
+    },
+    "منذ_${min}_دقيقة": {
+      "ar": "منذ ${min} دقيقة",
+      "files": ["pages\\settings\\page.tsx"]
+    },
+    "منذ_${h}_ساعة": {
+      "ar": "منذ ${h} ساعة",
+      "files": ["pages\\settings\\page.tsx"]
+    },
+    ">قمرة_pos</div>_<div_classname=": {
+      "ar": ">قمرة POS</div>\r\n            <div className=",
+      "files": ["pages\\settings\\page.tsx"]
+    },
+    ">_الإصدار_4_2_1": {
+      "ar": ">\r\n              الإصدار 4.2.1 · آخر تحديث 14 مايو 2026\r\n            </div>\r\n          </div>\r\n        </div>\r\n        <div className=",
+      "files": ["pages\\settings\\page.tsx"]
+    },
+    "رقم_الجهاز": {
+      "ar": "رقم الجهاز",
+      "files": ["pages\\settings\\page.tsx"]
+    },
+    "الفرع": {
+      "ar": "الفرع",
+      "files": ["pages\\settings\\page.tsx"]
+    },
+    "ميني_كيدز_·_العليا": {
+      "ar": "ميني كيدز · العليا",
+      "files": ["pages\\settings\\page.tsx"]
+    },
+    "آخر_مزامنة": {
+      "ar": "آخر مزامنة",
+      "files": ["pages\\settings\\page.tsx"]
+    },
+    "حالة_الفاتورة_الإلكترونية": {
+      "ar": "حالة الفاتورة الإلكترونية",
+      "files": ["pages\\settings\\page.tsx"]
+    },
+    "مفعّل_·_المرحلة_الثانية": {
+      "ar": "مفعّل · المرحلة الثانية",
+      "files": ["pages\\settings\\page.tsx"]
+    },
+    "جارٍ_المزامنة": {
+      "ar": "جارٍ المزامنة…",
+      "files": ["pages\\settings\\page.tsx"]
+    },
+    "مزامنة_الكتالوج_الآن": {
+      "ar": "مزامنة الكتالوج الآن",
+      "files": ["pages\\settings\\page.tsx"]
+    },
+    "}_>_فتح_لوحة_التحكم": {
+      "ar": ")}\r\n        >\r\n          فتح لوحة التحكم\r\n        </Btn>\r\n        <Btn variant=",
+      "files": ["pages\\settings\\page.tsx"]
+    },
+    "icon={<icons_lock_size={14}_/>}_onclick={": {
+      "ar": " icon={<Icons.Lock size={14} />} onClick={() => signOut()}>\r\n          تسجيل خروج\r\n        </Btn>\r\n      </div>\r\n    </>\r\n  );\r\n}\r\n\r\ninterface InfoLineProps {\r\n  label: string;\r\n  value: string;\r\n  mono?: boolean;\r\n  tone?: ",
+      "files": ["pages\\settings\\page.tsx"]
+    },
+    "${h}س_${m}د": {
+      "ar": "${h}س ${m}د",
+      "files": ["pages\\shift\\page.tsx"]
+    },
+    "نقد": {
+      "ar": "نقد",
+      "files": ["pages\\shift\\page.tsx"]
+    },
+    "بطاق": {
+      "ar": "بطاق",
+      "files": ["pages\\shift\\page.tsx"]
+    },
+    "فتح/إغلاق_الوردية_وحركة_الصندوق": {
+      "ar": "فتح/إغلاق الوردية وحركة الصندوق",
+      "files": ["pages\\shift\\page.tsx"]
+    },
+    ">_جارٍ_تحميل_بيانات_الوردية": {
+      "ar": ">\r\n          جارٍ تحميل بيانات الوردية…\r\n        </div>\r\n      </PageShell>\r\n    );\r\n  }\r\n\r\n  if (currentShiftQuery.isError && !openedAt) {\r\n    return (\r\n      <PageShell title=",
+      "files": ["pages\\shift\\page.tsx"]
+    },
+    ">_فشل_تحميل_بيانات_الوردية": {
+      "ar": ">\r\n              فشل تحميل بيانات الوردية\r\n            </div>\r\n            <div className=",
+      "files": ["pages\\shift\\page.tsx"]
+    },
+    "تعذّر_الاتصال_بالخادم_حاول_مرة": {
+      "ar": "تعذّر الاتصال بالخادم. حاول مرة أخرى.",
+      "files": ["pages\\shift\\page.tsx"]
+    },
+    "icon={<icons_refresh_size={16}_/>}_onclick={": {
+      "ar": "\r\n            icon={<Icons.Refresh size={16} />}\r\n            onClick={() => void currentShiftQuery.refetch()}\r\n          >\r\n            إعادة المحاولة\r\n          </Btn>\r\n        </div>\r\n      </PageShell>\r\n    );\r\n  }\r\n\r\n  if (!shiftOpen) {\r\n    return (\r\n      <PageShell title=",
+      "files": ["pages\\shift\\page.tsx"]
+    },
+    "افتتاح": {
+      "ar": "افتتاح",
+      "files": ["pages\\shift\\page.tsx"]
+    },
+    "رصيد_الافتتاح": {
+      "ar": "رصيد الافتتاح",
+      "files": ["pages\\shift\\page.tsx"]
+    },
+    "${fmtsar_effectiveopeningfloat_}_ر_س": {
+      "ar": "${fmtSAR(effectiveOpeningFloat)} ر.س",
+      "files": ["pages\\shift\\page.tsx"]
+    },
+    "إرجاع": {
+      "ar": "إرجاع",
+      "files": ["pages\\shift\\page.tsx"]
+    },
+    "بيع": {
+      "ar": "بيع",
+      "files": ["pages\\shift\\page.tsx"]
+    },
+    "}${fmtsar_math_abs_amt_}": {
+      "ar": "}${fmtSAR(Math.abs(amt))} ر.س",
+      "files": ["pages\\shift\\page.tsx"]
+    },
+    "سحب": {
+      "ar": "سحب",
+      "files": ["pages\\shift\\page.tsx"]
+    },
+    "إيداع": {
+      "ar": "إيداع",
+      "files": ["pages\\shift\\page.tsx"]
+    },
+    "تقرير_حركة_الصندوق": {
+      "ar": "تقرير حركة الصندوق",
+      "files": ["pages\\shift\\page.tsx"]
+    },
+    "النوع": {
+      "ar": "النوع",
+      "files": ["pages\\shift\\page.tsx"]
+    },
+    "الملاحظة": {
+      "ar": "الملاحظة",
+      "files": ["pages\\shift\\page.tsx"]
+    },
+    "المبلغ": {
+      "ar": "المبلغ",
+      "files": ["pages\\shift\\page.tsx"]
+    },
+    "icon={<icons_lock_size={16}_/>}_onclick={": {
+      "ar": "\r\n            icon={<Icons.Lock size={16} />}\r\n            onClick={() => setShowClose(true)}\r\n          >\r\n            إغلاق الوردية\r\n          </Btn>\r\n        </>\r\n      }\r\n    >\r\n      {/* Hero banner */}\r\n      <div className=",
+      "files": ["pages\\shift\\page.tsx"]
+    },
+    ">الوردية_مفتوحة</div>_<div_classname=": {
+      "ar": ">الوردية مفتوحة</div>\r\n            <div className=",
+      "files": ["pages\\shift\\page.tsx"]
+    },
+    ">_منذ_{shift_opened}_·": {
+      "ar": ">\r\n              منذ {shift.opened} · {shift.duration}\r\n            </div>\r\n          </div>\r\n        </div>\r\n        <div className=",
+      "files": ["pages\\shift\\page.tsx"]
+    },
+    "عدد_الفواتير": {
+      "ar": "عدد الفواتير",
+      "files": ["pages\\shift\\page.tsx"]
+    },
+    "المبيعات_الإجمالية": {
+      "ar": "المبيعات الإجمالية",
+      "files": ["pages\\shift\\page.tsx"]
+    },
+    "${fmtsar_totalsales_}_ر_س": {
+      "ar": "${fmtSAR(totalSales)} ر.س",
+      "files": ["pages\\shift\\page.tsx"]
+    },
+    "الصندوق_النقدي": {
+      "ar": "الصندوق النقدي",
+      "files": ["pages\\shift\\page.tsx"]
+    },
+    "icon={<icons_arrowdown_size={14}_/>}_onclick={": {
+      "ar": "\r\n                icon={<Icons.ArrowDown size={14} />}\r\n                onClick={() => setShowDrop(true)}\r\n              >\r\n                سحب\r\n              </Btn>\r\n              <Btn\r\n                size=",
+      "files": ["pages\\shift\\page.tsx"]
+    },
+    "icon={<icons_arrowup_size={14}_/>}_onclick={": {
+      "ar": "\r\n                icon={<Icons.ArrowUp size={14} />}\r\n                onClick={() => setShowPickup(true)}\r\n              >\r\n                إيداع\r\n              </Btn>\r\n            </div>\r\n          }\r\n        >\r\n          <div className=",
+      "files": ["pages\\shift\\page.tsx"]
+    },
+    "مبيعات_نقدية": {
+      "ar": "مبيعات نقدية",
+      "files": ["pages\\shift\\page.tsx"]
+    },
+    "مرتجعات_نقدية": {
+      "ar": "مرتجعات نقدية",
+      "files": ["pages\\shift\\page.tsx"]
+    },
+    "سحب_من_الصندوق": {
+      "ar": "سحب من الصندوق",
+      "files": ["pages\\shift\\page.tsx"]
+    },
+    "إيداع_للصندوق": {
+      "ar": "إيداع للصندوق",
+      "files": ["pages\\shift\\page.tsx"]
+    },
+    ">_المتوقع_في_الدرج_</span>": {
+      "ar": ">\r\n                المتوقع في الدرج\r\n              </span>\r\n              <span className=",
+      "files": ["pages\\shift\\page.tsx"]
+    },
+    ">إجمالي_مبيعات_الوردية</span>_<span_classname=": {
+      "ar": ">إجمالي مبيعات الوردية</span>\r\n            <span className=",
+      "files": ["pages\\shift\\page.tsx"]
+    },
+    ">{fmtsar_totalsales_}_ر_س</span>": {
+      "ar": ">{fmtSAR(totalSales)} ر.س</span>\r\n          </div>\r\n        </SectionCard>\r\n      </div>\r\n\r\n      <SectionCard title=",
+      "files": ["pages\\shift\\page.tsx"]
+    },
+    ">الوردية_مغلقة</div>_<div_classname=": {
+      "ar": ">الوردية مغلقة</div>\r\n        <div className=",
+      "files": ["pages\\shift\\page.tsx"]
+    },
+    ">_لازم_تفتح_وردية_وتدخل": {
+      "ar": ">\r\n          لازم تفتح وردية وتدخل رصيد الافتتاح علشان تبدأ تستقبل عمليات بيع.\r\n        </div>\r\n      </div>\r\n      <Btn variant=",
+      "files": ["pages\\shift\\page.tsx"]
+    },
+    "icon={<icons_plus_size={16}_/>}_onclick={onopen}>": {
+      "ar": " icon={<Icons.Plus size={16} />} onClick={onOpen}>\r\n        فتح وردية جديدة\r\n      </Btn>\r\n    </div>\r\n  );\r\n}\r\n\r\ninterface OpenShiftModalProps {\r\n  open: boolean;\r\n  onClose: () => void;\r\n}\r\n\r\nfunction OpenShiftModal({ open, onClose }: OpenShiftModalProps) {\r\n  const [amt, setAmt] = useState(",
+      "files": ["pages\\shift\\page.tsx"]
+    },
+    "فشل_فتح_الوردية": {
+      "ar": "فشل فتح الوردية",
+      "files": ["pages\\shift\\page.tsx"]
+    },
+    ">فتح_وردية</div>_</div>_<div_classname=": {
+      "ar": ">فتح وردية</div>\r\n        </div>\r\n        <div className=",
+      "files": ["pages\\shift\\page.tsx"]
+    },
+    ">رصيد_الافتتاح</span>_<span_classname=": {
+      "ar": ">رصيد الافتتاح</span>\r\n            <span className=",
+      "files": ["pages\\shift\\page.tsx"]
+    },
+    ">_ده_النقد_اللي_بدأت": {
+      "ar": ">\r\n            ده النقد اللي بدأت بيه الدرج. لو فاضي اضغط 0.\r\n          </div>\r\n\r\n          {err && (\r\n            <div className=",
+      "files": ["pages\\shift\\page.tsx"]
+    },
+    "full_onclick={onclose}>_إلغاء_</btn>_<btn": {
+      "ar": " full onClick={onClose}>\r\n              إلغاء\r\n            </Btn>\r\n            <Btn\r\n              variant=",
+      "files": ["pages\\shift\\page.tsx"]
+    },
+    "جارٍ_الفتح": {
+      "ar": "جارٍ الفتح…",
+      "files": ["pages\\shift\\page.tsx"]
+    },
+    "فتح_الوردية": {
+      "ar": "فتح الوردية",
+      "files": ["pages\\shift\\page.tsx"]
+    },
+    ">ر_س</span>_</span>_</div>_}": {
+      "ar": ">ر.س</span>\r\n      </span>\r\n    </div>\r\n  );\r\n}\r\n\r\ninterface PayBarProps {\r\n  label: string;\r\n  value: number;\r\n  total: number;\r\n  barClass: string;\r\n  fgClass: string;\r\n  icon: ReactNode;\r\n}\r\n\r\nfunction PayBar({ label, value, total, barClass, fgClass, icon }: PayBarProps) {\r\n  const pct = total ? Math.round((value / total) * 100) : 0;\r\n  return (\r\n    <div>\r\n      <div className=",
+      "files": ["pages\\shift\\page.tsx"]
+    },
+    "grid_}_>_<span>الوقت</span>_<span>النوع</span>": {
+      "ar": ",\r\n          grid,\r\n        )}\r\n      >\r\n        <span>الوقت</span>\r\n        <span>النوع</span>\r\n        <span>المرجع</span>\r\n        <span>الكاشير</span>\r\n        <span>الملاحظة</span>\r\n        <span className=",
+      "files": ["pages\\shift\\page.tsx"]
+    },
+    ">المبلغ</span>_</div>_{list_map_m": {
+      "ar": ">المبلغ</span>\r\n      </div>\r\n      {list.map((m, i) => (\r\n        <div\r\n          key={i}\r\n          className={cn(\r\n            ",
+      "files": ["pages\\shift\\page.tsx"]
+    },
+    "تسليم_نقدي_للإدارة": {
+      "ar": "تسليم نقدي للإدارة",
+      "files": ["pages\\shift\\page.tsx"]
+    },
+    "إيداع_نقدي_في_الصندوق": {
+      "ar": "إيداع نقدي في الصندوق",
+      "files": ["pages\\shift\\page.tsx"]
+    },
+    "يجب_إدخال_مبلغ_أكبر_من": {
+      "ar": "يجب إدخال مبلغ أكبر من صفر",
+      "files": ["pages\\shift\\page.tsx"]
+    },
+    "لا_يمكن_السحب_أكثر_من": {
+      "ar": "لا يمكن السحب أكثر من المتوفر في الدرج (${fmtSAR(expectedCash)} ر.س)",
+      "files": ["pages\\shift\\page.tsx"]
+    },
+    "فشل_الحفظ": {
+      "ar": "فشل الحفظ",
+      "files": ["pages\\shift\\page.tsx"]
+    },
+    "إيداع_في_الصندوق": {
+      "ar": "إيداع في الصندوق",
+      "files": ["pages\\shift\\page.tsx"]
+    },
+    ">المبلغ</span>_<span_classname=": {
+      "ar": ">المبلغ</span>\r\n            <span className=",
+      "files": ["pages\\shift\\page.tsx"]
+    },
+    ">المتاح_في_الدرج</span>_<span_classname=": {
+      "ar": ">المتاح في الدرج</span>\r\n              <span className=",
+      "files": ["pages\\shift\\page.tsx"]
+    },
+    ">{fmtsar_expectedcash_}_ر_س</span>": {
+      "ar": ">{fmtSAR(expectedCash)} ر.س</span>\r\n            </div>\r\n          )}\r\n          {validationError && (\r\n            <div className=",
+      "files": ["pages\\shift\\page.tsx"]
+    },
+    ">السبب</span>_<select_value={reason}_onchange={_e": {
+      "ar": ">السبب</span>\r\n            <select\r\n              value={reason}\r\n              onChange={(e) => setReason(e.target.value)}\r\n              className=",
+      "files": ["pages\\shift\\page.tsx"]
+    },
+    ">_{isdrop_<>_<option>تسليم_نقدي": {
+      "ar": "\r\n            >\r\n              {isDrop ? (\r\n                <>\r\n                  <option>تسليم نقدي للإدارة</option>\r\n                  <option>صرف نثريات</option>\r\n                  <option>دفع لمورد</option>\r\n                  <option>سبب آخر</option>\r\n                </>\r\n              ) : (\r\n                <>\r\n                  <option>إيداع نقدي في الصندوق</option>\r\n                  <option>إيداع من الإدارة</option>\r\n                  <option>سبب آخر</option>\r\n                </>\r\n              )}\r\n            </select>\r\n          </label>\r\n\r\n          {error && (\r\n            <div className=",
+      "files": ["pages\\shift\\page.tsx"]
+    },
+    "full_onclick={onclose}_disabled={issaving}>_إلغاء_</btn>": {
+      "ar": " full onClick={onClose} disabled={isSaving}>\r\n              إلغاء\r\n            </Btn>\r\n            <Btn\r\n              variant=",
+      "files": ["pages\\shift\\page.tsx"]
+    },
+    "تأكيد": {
+      "ar": "تأكيد",
+      "files": ["pages\\shift\\page.tsx"]
+    },
+    "فشل_إغلاق_الوردية": {
+      "ar": "فشل إغلاق الوردية",
+      "files": ["pages\\shift\\page.tsx"]
+    },
+    ">إغلاق_الوردية</div>_<div_classname=": {
+      "ar": ">إغلاق الوردية</div>\r\n          <div className=",
+      "files": ["pages\\shift\\page.tsx"]
+    },
+    ">_عُد_النقدية_في_الدرج": {
+      "ar": ">\r\n            عُد النقدية في الدرج وأكّد المبلغ\r\n          </div>\r\n        </div>\r\n        <button\r\n          onClick={onClose}\r\n          className=",
+      "files": ["pages\\shift\\page.tsx"]
+    },
+    ">ملخّص_الوردية</div>_<cashrow_label=": {
+      "ar": ">ملخّص الوردية</div>\r\n          <CashRow label=",
+      "files": ["pages\\shift\\page.tsx"]
+    },
+    "إيداعات": {
+      "ar": "إيداعات",
+      "files": ["pages\\shift\\page.tsx"]
+    },
+    ">_{fmtsar_shift_expectedcash_}": {
+      "ar": ">\r\n              {fmtSAR(shift.expectedCash)} ر.س\r\n            </span>\r\n          </div>\r\n        </div>\r\n\r\n        <div className=",
+      "files": ["pages\\shift\\page.tsx"]
+    },
+    ">المبلغ_المعدود</div>_<div_classname=": {
+      "ar": ">المبلغ المعدود</div>\r\n          <div\r\n            className=",
+      "files": ["pages\\shift\\page.tsx"]
+    },
+    "مطابق": {
+      "ar": "مطابق",
+      "files": ["pages\\shift\\page.tsx"]
+    },
+    "زيادة": {
+      "ar": "زيادة",
+      "files": ["pages\\shift\\page.tsx"]
+    },
+    "عجز": {
+      "ar": "عجز",
+      "files": ["pages\\shift\\page.tsx"]
+    },
+    "}_{fmtsar_math_abs_diff": {
+      "ar": "}\r\n                {fmtSAR(Math.abs(diff))} ر.س\r\n              </span>\r\n            </div>\r\n          )}\r\n\r\n          {err && (\r\n            <div className=",
+      "files": ["pages\\shift\\page.tsx"]
+    },
+    "جارٍ_الإغلاق": {
+      "ar": "جارٍ الإغلاق…",
+      "files": ["pages\\shift\\page.tsx"]
+    },
+    "تأكيد_الإغلاق_وطباعة_z": {
+      "ar": "تأكيد الإغلاق وطباعة Z",
+      "files": ["pages\\shift\\page.tsx"]
+    },
+    "/>_جارٍ_تحميل_المتاجر_</div>": {
+      "ar": " />\n          جارٍ تحميل المتاجر…\n        </div>\n      </div>\n    );\n  }\n\n  if (error) {\n    return (\n      <div\n        dir=",
+      "files": ["pages\\store-picker\\page.tsx"]
+    },
+    ">تعذّر_تحميل_المتاجر</div>_<div_classname=": {
+      "ar": ">تعذّر تحميل المتاجر</div>\n          <div className=",
+      "files": ["pages\\store-picker\\page.tsx"]
+    },
+    ">_لا_توجد_متاجر_متاحة": {
+      "ar": ">\n          لا توجد متاجر متاحة لهذا الحساب.\n        </div>\n      </div>\n    );\n  }\n\n  return (\n    <div\n      dir=",
+      "files": ["pages\\store-picker\\page.tsx"]
+    },
+    ">اختر_المتجر</h1>_<p_classname=": {
+      "ar": ">اختر المتجر</h1>\n          <p className=",
+      "files": ["pages\\store-picker\\page.tsx"]
+    },
+    ">_اختر_المتجر_اللي_تبي": {
+      "ar": ">\n            اختر المتجر اللي تبي تشتغل عليه. تقدر تغيّره من الشريط الجانبي.\n          </p>\n        </div>\n\n        <div className=",
+      "files": ["pages\\store-picker\\page.tsx"]
+    }
+  },
+  "byFile": {
+    "components\\custom\\BarcodeScannerModal.tsx": {
+      ">مسح_الباركود</div>_<div_classname=": ">مسح الباركود</div>\r\n          <div className=",
+      ">_وجّه_الكاميرا_نحو_الباركود": ">\r\n            وجّه الكاميرا نحو الباركود للمسح التلقائي\r\n          </div>\r\n        </div>\r\n\r\n        <div className="
+    },
+    "components\\custom\\ProductPatch.tsx": {
+      "replace_/[^؀_ۿa_za_z]/g": ").replace(/[^؀-ۿA-Za-z]/g, "
+    },
+    "components\\custom\\ReceiptPaper.tsx": {
+      "><title>إيصال</title>_<style>${styles}</style>_<style>_root_{": "><title>إيصال</title>\r\n<style>${styles}</style>\r\n<style>\r\n  :root { ${cssVarsBlock} }\r\n  @page { margin: 0; size: auto; }\r\n  body { display: flex; justify-content: center; padding: 16px; background: #fff; }\r\n  * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }\r\n</style>\r\n</head>\r\n<body>${html}\r\n<script>\r\nwindow.onload = function () {\r\n  setTimeout(function () { window.print(); window.close(); }, 200);\r\n};\r\n</script>\r\n</body></html>",
+      ">متجر_ميني_كيدز</div>_<div_classname=": ">متجر ميني كيدز</div>\r\n          <div className=",
+      ">الرياض_—_العليا</div>_<div_classname=": ">الرياض — العليا</div>\r\n          <div className=",
+      ">_الرقم_الضريبي_300012345600003_</div>": ">\r\n            الرقم الضريبي: 300012345600003\r\n          </div>\r\n        </div>\r\n\r\n        <div className=",
+      ">_<span>الفاتورة</span>_<span>#{poshandel}</span>_</div>_<div": ">\r\n            <span>الفاتورة</span>\r\n            <span>#{posHandel}</span>\r\n          </div>\r\n          <div className=",
+      ">_<span>التاريخ</span>_<span>_{fmtdatear_now": ">\r\n            <span>التاريخ</span>\r\n            <span>\r\n              {fmtDateAr(now)} {fmtClock(now)}\r\n            </span>\r\n          </div>\r\n          <div className=",
+      ">_<span>الكاشير</span>_<span>عبد_الله_س": ">\r\n            <span>الكاشير</span>\r\n            <span>عبد الله س.</span>\r\n          </div>\r\n          {customerName && (\r\n            <div className=",
+      ">_<span>العميل</span>_<span_classname=": ">\r\n              <span>العميل</span>\r\n              <span className=",
+      ">_<span>المجموع</span>_<span>{fmtsar_subtotal_}</span>": ">\r\n            <span>المجموع</span>\r\n            <span>{fmtSAR(subtotal)}</span>\r\n          </div>\r\n          {discountAmt > 0 && (\r\n            <div className=",
+      ">_<span>خصم</span>_<span>_{fmtsar_discountamt": ">\r\n              <span>خصم</span>\r\n              <span>-{fmtSAR(discountAmt)}</span>\r\n            </div>\r\n          )}\r\n          <div className=",
+      ">_<span>ض_القيمة_المضافة_15%</span>": ">\r\n            <span>ض. القيمة المضافة 15%</span>\r\n            <span>{fmtSAR(vat)}</span>\r\n          </div>\r\n          <div className=",
+      ">_<span>الإجمالي</span>_<span>{fmtsar_total_}": ">\r\n            <span>الإجمالي</span>\r\n            <span>{fmtSAR(total)} ر.س</span>\r\n          </div>\r\n          <div className=",
+      ">_<span>طريقة_الدفع</span>_<span_classname=": ">\r\n            <span>طريقة الدفع</span>\r\n            <span className=",
+      ">_<span>المدفوع</span>_<span>{fmtsar_tendered_}</span>": ">\r\n                <span>المدفوع</span>\r\n                <span>{fmtSAR(tendered)}</span>\r\n              </div>\r\n              <div className=",
+      ">_<span>الباقي</span>_<span>{fmtsar_change_}</span>": ">\r\n                <span>الباقي</span>\r\n                <span>{fmtSAR(change)}</span>\r\n              </div>\r\n            </>\r\n          )}\r\n        </div>\r\n\r\n        <div className=",
+      ">شكراً_لزيارتكم</div>_<div_classname=": ">شكراً لزيارتكم</div>\r\n          <div className=",
+      ">_الرجاء_الاحتفاظ_بالإيصال_للاستبدال": ">\r\n            الرجاء الاحتفاظ بالإيصال للاستبدال\r\n          </div>\r\n          <div\r\n            className="
+    },
+    "components\\custom\\RemoveItemsModal.tsx": {
+      ">تعديل_الفاتورة</div>_<div_classname=": ">تعديل الفاتورة</div>\r\n          <div className=",
+      ">_عدّل_الكميات_لكل_صنف": ">\r\n            عدّل الكميات لكل صنف\r\n          </div>\r\n        </div>\r\n        <button\r\n          onClick={handleClose}\r\n          className=",
+      ">سيتم_الحذف</span>_}_</div>_<div": ">سيتم الحذف</span>\r\n                  )}\r\n                </div>\r\n                <div className=",
+      "سيتم_إرجاع_جميع_الأصناف": "سيتم إرجاع جميع الأصناف",
+      "سيتم_حذف_${removedcount}_صنف": "سيتم حذف ${removedCount} صنف",
+      "لم_يتم_إجراء_أي_تغيير": "لم يتم إجراء أي تغيير",
+      "onclick={handleclose}>_إلغاء_</btn>_{allremoved_<btn": " onClick={handleClose}>\r\n            إلغاء\r\n          </Btn>\r\n          {allRemoved ? (\r\n            <Btn\r\n              variant=",
+      "icon={<icons_undo_size={14}_/>}_disabled={ispending}": "\r\n              icon={<Icons.Undo size={14} />}\r\n              disabled={isPending}\r\n              onClick={handleConfirm}\r\n            >\r\n              إرجاع الفاتورة\r\n            </Btn>\r\n          ) : (\r\n            <Btn\r\n              variant="
+    },
+    "components\\layout\\AuthGate.tsx": {
+      ">جارٍ_تجهيز_التطبيق_</div>_</div>": ">جارٍ تجهيز التطبيق…</div>\r\n      </div>\r\n    </div>\r\n  );\r\n}\r\n\r\nexport function AuthGate({ children }: AuthGateProps) {\r\n  const token = useAuth((s) => s.token);\r\n  const app = useAuth((s) => s.app);\r\n  const locationId = useAuth((s) => s.locationId);\r\n  const signOut = useAuth((s) => s.signOut);\r\n  const isOnline = useNetworkStatus();\r\n  const [ready, setReady] = useState(false);\r\n  const [verifying, setVerifying] = useState(true);\r\n  const verified = useRef(false);\r\n\r\n  useEffect(() => {\r\n    const t = setTimeout(() => setReady(true), 600);\r\n    return () => clearTimeout(t);\r\n  }, []);\r\n\r\n  function removeAuthFromUrl() {\r\n    const cleaned = new URLSearchParams(window.location.search);\r\n    for (const k of [\r\n      "
+    },
+    "components\\layout\\DashboardHeader.tsx": {
+      "ابحث_بالاسم_أو_رمز_المنتج": "ابحث بالاسم أو رمز المنتج...",
+      "مسح": "مسح",
+      "مسح_باركود": "مسح باركود",
+      ">_مبيعات_اليوم_</span>_{loading": ">\r\n            مبيعات اليوم\r\n          </span>\r\n\r\n          {loading ? (\r\n            <Skeleton className=",
+      ">_ر_س_</span>_</>": ">\r\n                    ر.س\r\n                  </span>\r\n                </>\r\n              )}\r\n            </span>\r\n          )}\r\n        </div>\r\n\r\n        <div className=",
+      ">_الفواتير_</span>_{loading_<skeleton": ">\r\n            الفواتير\r\n          </span>\r\n          {loading ? (\r\n            <Skeleton className=",
+      "إظهار_المبيعات": "إظهار المبيعات",
+      "إخفاء_المبيعات": "إخفاء المبيعات",
+      "مزامنة": "مزامنة...",
+      "متصل": "متصل",
+      "غير_متصل": "غير متصل",
+      "صباحاً": "صباحاً",
+      "مساءً": "مساءً"
+    },
+    "pages\\settings\\page.tsx": {
+      "غير_متصل": "غير متصل",
+      "الأجهزة": "الأجهزة",
+      "الإيصال": "الإيصال",
+      "العرض": "العرض",
+      "الاختصارات": "الاختصارات",
+      "عن_النظام": "عن النظام",
+      "إعدادات_الجهاز": "إعدادات الجهاز",
+      "إعدادات_هذا_الجهاز_فقط_—": "إعدادات هذا الجهاز فقط — الإدارة الكاملة في لوحة التحكم",
+      ">_<icons_external_size={16}_/>": "\r\n          >\r\n            <Icons.External size={16} />\r\n            إدارة المتجر\r\n            <span className=",
+      "الخادم_المحلي_9100": "الخادم المحلي (9100)",
+      "${modelabel}_·_متصل": "${modeLabel} · متصل",
+      "${modelabel}_·_غير_متصل": "${modeLabel} · غير متصل",
+      "طريقة_الاتصال": "طريقة الاتصال",
+      "وضع_الاتصال": "وضع الاتصال",
+      "يتصل_عبر_خادم_node_js": "يتصل عبر خادم Node.js المحلي (منفذ 9100)",
+      "يتصل_مباشرة_عبر_webusb_من": "يتصل مباشرة عبر WebUSB من المتصفح",
+      "الأجهزة_المتصلة": "الأجهزة المتصلة",
+      "طابعة_الإيصالات": "طابعة الإيصالات",
+      ">webusb_غير_متاح</span>_connected_<btn": ">WebUSB غير متاح</span>\r\n            ) : connected ? (\r\n              <Btn size=",
+      "onclick={disconnect}>_فصل_</btn>_<btn_size=": " onClick={disconnect}>\r\n                فصل\r\n              </Btn>\r\n            ) : (\r\n              <Btn size=",
+      "onclick={connect}>_اتصال_</btn>_}_/>": " onClick={connect}>\r\n                اتصال\r\n              </Btn>\r\n            )\r\n          }\r\n        />\r\n        <Row\r\n          icon={<Icons.Card size={18} />}\r\n          title=",
+      "متصل_·_محاكاة": "متصل · محاكاة",
+      "غير_متصل_·_محاكاة": "غير متصل · محاكاة",
+      "درج_النقدية": "درج النقدية",
+      "مفتوح": "مفتوح",
+      "متصل_عبر_الطابعة": "متصل عبر الطابعة",
+      "بحاجة_لاتصال_الطابعة": "بحاجة لاتصال الطابعة",
+      "إغلاق": "إغلاق",
+      "فتح": "فتح",
+      "قارئ_الباركود": "قارئ الباركود",
+      "مفعل_·_hid": "مفعل · HID",
+      "معطل": "معطل",
+      "ميزان_رقمي": "ميزان رقمي",
+      "مستقر": "مستقر",
+      "غير_مستقر": "غير مستقر",
+      "onclick={disconnectscale}>_فصل_</btn>_<btn_size=": " onClick={disconnectScale}>\r\n                فصل\r\n              </Btn>\r\n            ) : (\r\n              <Btn\r\n                size=",
+      "الميزان_الرقمي_يحتاج_وضع_الخادم": "الميزان الرقمي يحتاج وضع الخادم المحلي",
+      "جاري": "جاري...",
+      "اتصال": "اتصال",
+      "اختبار_الأجهزة": "اختبار الأجهزة",
+      "طباعة_اختبارية": "طباعة اختبارية",
+      "فتح_الدرج": "فتح الدرج",
+      "icon={<icons_card_size={14}_/>}_disabled>": " icon={<Icons.Card size={14} />} disabled>\r\n            قيد التطوير\r\n          </Btn>\r\n        </div>\r\n        {!supported && (\r\n          <div className=",
+      ">_webusb_غير_مدعوم_في": ">\r\n            WebUSB غير مدعوم في هذا المتصفح. استخدم Chrome أو Edge على localhost أو HTTPS.\r\n          </div>\r\n        )}\r\n      </SectionCard>\r\n    </>\r\n  );\r\n}\r\n\r\ninterface FieldProps {\r\n  label: string;\r\n  hint?: string;\r\n  children: ReactNode;\r\n  full?: boolean;\r\n}\r\n\r\nfunction Field({ label, hint, children, full }: FieldProps) {\r\n  return (\r\n    <label className={cn(",
+      "إعدادات_الإيصال": "إعدادات الإيصال",
+      "حجم_ورقة_الإيصال": "حجم ورقة الإيصال",
+      ">58_مم</option>_<option_value=": ">58 مم</option>\r\n            <option value=",
+      ">80_مم</option>_</select>_</field>_<field": ">80 مم</option>\r\n          </select>\r\n        </Field>\r\n        <Field label=",
+      ">طباعة_الشعار</span>_</div>_<div_classname=": ">طباعة الشعار</span>\r\n        </div>\r\n        <div className=",
+      ">_طباعة_qr_الفاتورة_الإلكترونية": ">\r\n            طباعة QR الفاتورة الإلكترونية\r\n          </span>\r\n        </div>\r\n        <div className=",
+      ">طباعة_الباركود</span>_</div>_<div_classname=": ">طباعة الباركود</span>\r\n        </div>\r\n        <div className=",
+      ">_طباعة_تلقائية_بعد_كل": ">\r\n            طباعة تلقائية بعد كل عملية\r\n          </span>\r\n        </div>\r\n        <div className=",
+      ">_إرسال_نسخة_sms_تلقائياً": ">\r\n            إرسال نسخة SMS تلقائياً للعملاء\r\n          </span>\r\n        </div>\r\n      </div>\r\n      <div className=",
+      ">_محتوى_الإيصال_الشعار_نص": ">\r\n          محتوى الإيصال (الشعار، نص الترويسة والتذييل، الرقم الضريبي) يُدار من\r\n          <a\r\n            href=",
+      ">_لوحة_التحكم_↗_</a>": "\r\n          >\r\n            لوحة التحكم ↗\r\n          </a>\r\n        </div>\r\n      </div>\r\n    </SectionCard>\r\n  );\r\n}\r\n\r\nfunction DisplaySection() {\r\n  const {\r\n    lang,\r\n    theme,\r\n    showShortcuts,\r\n    soundAdd,\r\n    soundPay,\r\n    singleCashierMode,\r\n    setLang,\r\n    setTheme,\r\n    setShowShortcuts,\r\n    setSoundAdd,\r\n    setSoundPay,\r\n    setSingleCashierMode,\r\n  } = useSettings();\r\n\r\n  return (\r\n    <SectionCard title=",
+      "اللغة": "اللغة",
+      ">العربية</option>_<option_value=": ">العربية</option>\r\n            <option value=",
+      "السمة": "السمة",
+      ">فاتح</option>_<option_value=": ">فاتح</option>\r\n            <option value=",
+      ">حسب_النظام</option>_<option_value=": ">حسب النظام</option>\r\n            <option value=",
+      ">داكن</option>_</select>_</field>_</div>_<div": ">داكن</option>\r\n          </select>\r\n        </Field>\r\n      </div>\r\n      <div className=",
+      ">_إظهار_اختصارات_لوحة_المفاتيح": ">\r\n            إظهار اختصارات لوحة المفاتيح\r\n          </span>\r\n        </div>\r\n        <div className=",
+      ">صوت_عند_إضافة_منتج</span>_</div>": ">صوت عند إضافة منتج</span>\r\n        </div>\r\n        <div className=",
+      ">صوت_عند_نجاح_الدفع</span>_</div>": ">صوت عند نجاح الدفع</span>\r\n        </div>\r\n        <div className=",
+      ">_وضع_الكاشير_الواحد_تكبير": ">\r\n            وضع الكاشير الواحد (تكبير العناصر)\r\n          </span>\r\n        </div>\r\n      </div>\r\n    </SectionCard>\r\n  );\r\n}\r\n\r\nfunction ShortcutsSection() {\r\n  const list = [\r\n    { k: ",
+      "تنقّل_بين_التصنيفات": "تنقّل بين التصنيفات",
+      "تركيز_شريط_البحث": "تركيز شريط البحث",
+      "فتح_شاشة_الدفع": "فتح شاشة الدفع",
+      "إضافة_عميل_للفاتورة": "إضافة عميل للفاتورة",
+      "تطبيق_خصم": "تطبيق خصم",
+      "إغلاق_النوافذ": "إغلاق النوافذ",
+      "تعليق_الفاتورة": "تعليق الفاتورة",
+      "بيع_جديد": "بيع جديد",
+      "إرجاع_آخر_فاتورة": "إرجاع آخر فاتورة",
+      "اختصارات_لوحة_المفاتيح": "اختصارات لوحة المفاتيح",
+      "الآن": "الآن",
+      "منذ_أقل_من_دقيقة": "منذ أقل من دقيقة",
+      "منذ_${min}_دقيقة": "منذ ${min} دقيقة",
+      "منذ_${h}_ساعة": "منذ ${h} ساعة",
+      ">قمرة_pos</div>_<div_classname=": ">قمرة POS</div>\r\n            <div className=",
+      ">_الإصدار_4_2_1": ">\r\n              الإصدار 4.2.1 · آخر تحديث 14 مايو 2026\r\n            </div>\r\n          </div>\r\n        </div>\r\n        <div className=",
+      "رقم_الجهاز": "رقم الجهاز",
+      "الفرع": "الفرع",
+      "ميني_كيدز_·_العليا": "ميني كيدز · العليا",
+      "آخر_مزامنة": "آخر مزامنة",
+      "حالة_الفاتورة_الإلكترونية": "حالة الفاتورة الإلكترونية",
+      "مفعّل_·_المرحلة_الثانية": "مفعّل · المرحلة الثانية",
+      "جارٍ_المزامنة": "جارٍ المزامنة…",
+      "مزامنة_الكتالوج_الآن": "مزامنة الكتالوج الآن",
+      "}_>_فتح_لوحة_التحكم": ")}\r\n        >\r\n          فتح لوحة التحكم\r\n        </Btn>\r\n        <Btn variant=",
+      "icon={<icons_lock_size={14}_/>}_onclick={": " icon={<Icons.Lock size={14} />} onClick={() => signOut()}>\r\n          تسجيل خروج\r\n        </Btn>\r\n      </div>\r\n    </>\r\n  );\r\n}\r\n\r\ninterface InfoLineProps {\r\n  label: string;\r\n  value: string;\r\n  mono?: boolean;\r\n  tone?: "
+    },
+    "components\\layout\\MobileHeader.tsx": {
+      "نقطة_البيع": "نقطة البيع",
+      "الفواتير": "الفواتير",
+      "الوردية": "الوردية",
+      "الجهاز": "الجهاز",
+      "قمرة": "قمرة",
+      "فتح_القائمة": "فتح القائمة"
+    },
+    "components\\layout\\SideNav.tsx": {
+      "نقطة_البيع": "نقطة البيع",
+      "الفواتير": "الفواتير",
+      "الوردية": "الوردية",
+      "الجهاز": "الجهاز",
+      ">القائمة</sheettitle>_<div_classname=": ">القائمة</SheetTitle>\n          <div className=",
+      "توسيع_القائمة": "توسيع القائمة",
+      "sideoffset={6}>_توسيع_</tooltipcontent>_</tooltip>_<tooltip>": " sideOffset={6}>\n            توسيع\n          </TooltipContent>\n        </Tooltip>\n        <Tooltip>\n          <TooltipTrigger asChild>{brandButton}</TooltipTrigger>\n          <TooltipContent side=",
+      "طي_القائمة": "طي القائمة",
+      "/>_</button>_</tooltiptrigger>_<tooltipcontent_sideoffset={6}>طي</tooltipcontent>": " />\n          </button>\n        </TooltipTrigger>\n        <TooltipContent sideOffset={6}>طي</TooltipContent>\n      </Tooltip>\n    </div>\n  );\n}\n\nfunction UserFooter({ collapsed }: { collapsed: boolean }) {\n  const user = useAuth((s) => s.user);\n  const signOut = useAuth((s) => s.signOut);\n  const name = user?.name ?? ",
+      "كاشير": "كاشير",
+      "/>_<span>لوحة_التحكم</span>_</a>_</dropdownmenuitem>": " />\n              <span>لوحة التحكم</span>\n            </a>\n          </DropdownMenuItem>\n          <DropdownMenuSeparator />\n          <DropdownMenuItem\n            onSelect={() => {\n              if (confirm("
+    },
+    "pages\\invoices\\page.tsx": {
+      "الفواتير": "الفواتير",
+      "زائر": "زائر",
+      "مكتملة": "مكتملة",
+      "مرتجعة": "مرتجعة",
+      "ملغاة": "ملغاة",
+      "قيد_الانتظار": "قيد الانتظار",
+      "}_}_const_status_badge_record<invoicestatus": " },\r\n};\r\n\r\nconst STATUS_BADGE: Record<InvoiceStatus, string> = {\r\n  مكتملة: ",
+      "فواتير_اليوم_على_هذا_الجهاز": "فواتير اليوم على هذا الجهاز",
+      "اليوم": "اليوم",
+      "مرتجعات": "مرتجعات",
+      "معلّقة": "معلّقة",
+      "كشف_الفواتير": "كشف الفواتير",
+      "المرجع": "المرجع",
+      "الوقت": "الوقت",
+      "العميل": "العميل",
+      "المشرف": "المشرف",
+      "القطع": "القطع",
+      "الدفع": "الدفع",
+      "الإجمالي": "الإجمالي",
+      "الحالة": "الحالة",
+      "${fmtsar_inv_total_}_ر": "${fmtSAR(inv.total)} ر.س",
+      "}}_>_بيع_جديد_</btn>": ");\r\n            }}\r\n          >\r\n            بيع جديد\r\n          </Btn>\r\n        </>\r\n      }\r\n    >\r\n      <div\r\n        className={cn(\r\n          ",
+      "ابحث_برقم_الفاتورة": "ابحث برقم الفاتورة...",
+      "}_فاتورة_{pagination_&&_pagination": "} فاتورة\r\n              {pagination && pagination.totalPages > 1 && (\r\n                <span className=",
+      "}الصفحة_{pagination_currentpage}_من_{pagination": "}الصفحة {pagination.currentPage} من {pagination.totalPages}\r\n                </span>\r\n              )}\r\n            </span>\r\n          </div>\r\n\r\n          <div className=",
+      ">جارٍ_تحميل_الفواتير_</div>_</div>": ">جارٍ تحميل الفواتير…</div>\r\n              </div>\r\n            ) : visibleCount === 0 ? (\r\n              <div className=",
+      ">_لا_توجد_فواتير_في": ">\r\n                لا توجد فواتير في هذا التصنيف\r\n              </div>\r\n            ) : (\r\n              <InvoicesList\r\n                list={displayList}\r\n                onPick={(inv) => setSelectedId(inv.id)}\r\n                selectedId={selected?.id}\r\n              />\r\n            )}\r\n\r\n            {pagination && pagination.totalPages > 1 && invoices.length > 0 && (\r\n              <div className=",
+      "disabled={page_<=_1_||_orders": "\r\n                    disabled={page <= 1 || orders.isLoading}\r\n                    onClick={() => setPage((p) => Math.max(1, p - 1))}\r\n                    icon={<Icons.ArrowRight size={14} />}\r\n                  >\r\n                    السابق\r\n                  </Btn>\r\n                  <Btn\r\n                    variant=",
+      "disabled={_pagination_hasnextpage_||_orders": "\r\n                    disabled={!pagination.hasNextPage || orders.isLoading}\r\n                    onClick={() => setPage((p) => p + 1)}\r\n                    iconRight={<Icons.ArrowLeft size={14} />}\r\n                  >\r\n                    التالي\r\n                  </Btn>\r\n                </div>\r\n              </div>\r\n            )}\r\n          </div>\r\n        </div>\r\n\r\n        {selected && (\r\n          <InvoiceDetail invoice={selected} onClose={() => setSelectedId(null)} />\r\n        )}\r\n      </div>\r\n    </PageShell>\r\n  );\r\n}\r\n\r\ninterface InvoicesListProps {\r\n  list: Invoice[];\r\n  onPick: (i: Invoice) => void;\r\n  selectedId?: string;\r\n}\r\n\r\nfunction InvoicesList({ list, onPick, selectedId }: InvoicesListProps) {\r\n  const grid =\r\n    ",
+      "grid_}_>_<span>المرجع</span>_<span>الوقت</span>": ",\r\n          grid,\r\n        )}\r\n      >\r\n        <span>المرجع</span>\r\n        <span>الوقت</span>\r\n        <span>العميل</span>\r\n        <span>المشرف</span>\r\n        <span className=",
+      ">القطع</span>_<span>الدفع</span>_<span_classname=": ">القطع</span>\r\n        <span>الدفع</span>\r\n        <span className=",
+      ">الإجمالي</span>_<span>الحالة</span>_</div>_{list_map": ">الإجمالي</span>\r\n        <span>الحالة</span>\r\n      </div>\r\n      {list.map((t) => {\r\n        const isSelected = t.id === selectedId;\r\n        return (\r\n          <button\r\n            key={t.id}\r\n            onClick={() => onPick(t)}\r\n            className={cn(\r\n              ",
+      ">ر_س</span>_</span>_<span_classname={cn": ">ر.س</span>\r\n            </span>\r\n            <span\r\n              className={cn(\r\n                ",
+      "طريقة_الدفع": "طريقة الدفع",
+      "ملاحظة": "ملاحظة",
+      ">الأصناف</div>_{invoice_items_map_l": ">الأصناف</div>\r\n        {invoice.items.map((l, i) => (\r\n          <div key={i} className=",
+      "المجموع": "المجموع",
+      "${fmtsar_subtotal_}_ر_س": "${fmtSAR(subtotal)} ر.س",
+      "ض_القيمة_المضافة_15%": "ض. القيمة المضافة (15%)",
+      "${fmtsar_vat_}_ر_س": "${fmtSAR(vat)} ر.س",
+      ">_<span>الإجمالي</span>_<span_classname=": ">\r\n          <span>الإجمالي</span>\r\n          <span className=",
+      ">ر_س</span>_</span>_</div>_</div>": ">ر.س</span>\r\n          </span>\r\n        </div>\r\n      </div>\r\n\r\n      <div className=",
+      "}}_>_استئناف_</btn>_<>": ");\r\n            }}\r\n          >\r\n            استئناف\r\n          </Btn>\r\n        ) : (\r\n          <>\r\n            <Btn\r\n              variant=",
+      "full_icon={<icons_printer_size={14}_/>}": "\r\n              full\r\n              icon={<Icons.Printer size={14} />}\r\n              onClick={() => receiptRef.current?.print()}\r\n            >\r\n              طباعة الإيصال\r\n            </Btn>\r\n            {invoice.status === ",
+      "full_icon={<icons_settings_size={14}_/>}": "\r\n                  full\r\n                  icon={<Icons.Settings size={14} />}\r\n                  onClick={() => setShowRemoveModal(true)}\r\n                >\r\n                  تعديل\r\n                </Btn>\r\n                <Btn\r\n                  variant=",
+      "هل_أنت_متأكد_من_إرجاع": "هل أنت متأكد من إرجاع الفاتورة؟",
+      "جارٍ_الإرجاع": "جارٍ الإرجاع…",
+      "إرجاع_الفاتورة": "إرجاع الفاتورة"
+    },
+    "pages\\shift\\page.tsx": {
+      "الوردية": "الوردية",
+      "مرتجعة": "مرتجعة",
+      "نقدي": "نقدي",
+      "بطاقة_مدى/فيزا": "بطاقة مدى/فيزا",
+      "تحويل": "تحويل",
+      "لا_توجد_وردية_مفتوحة": "لا توجد وردية مفتوحة",
+      "الكاشير": "الكاشير",
+      "مرتجعات": "مرتجعات",
+      "المرجع": "المرجع",
+      "الوقت": "الوقت",
+      ">ر_س</span>_</span>_</div>_</div>": ">ر.س</span>\r\n          </span>\r\n        </div>\r\n      </div>\r\n\r\n      <div className=",
+      "جارٍ_الحفظ": "جارٍ الحفظ…",
+      "${h}س_${m}د": "${h}س ${m}د",
+      "نقد": "نقد",
+      "بطاق": "بطاق",
+      "فتح/إغلاق_الوردية_وحركة_الصندوق": "فتح/إغلاق الوردية وحركة الصندوق",
+      ">_جارٍ_تحميل_بيانات_الوردية": ">\r\n          جارٍ تحميل بيانات الوردية…\r\n        </div>\r\n      </PageShell>\r\n    );\r\n  }\r\n\r\n  if (currentShiftQuery.isError && !openedAt) {\r\n    return (\r\n      <PageShell title=",
+      ">_فشل_تحميل_بيانات_الوردية": ">\r\n              فشل تحميل بيانات الوردية\r\n            </div>\r\n            <div className=",
+      "تعذّر_الاتصال_بالخادم_حاول_مرة": "تعذّر الاتصال بالخادم. حاول مرة أخرى.",
+      "icon={<icons_refresh_size={16}_/>}_onclick={": "\r\n            icon={<Icons.Refresh size={16} />}\r\n            onClick={() => void currentShiftQuery.refetch()}\r\n          >\r\n            إعادة المحاولة\r\n          </Btn>\r\n        </div>\r\n      </PageShell>\r\n    );\r\n  }\r\n\r\n  if (!shiftOpen) {\r\n    return (\r\n      <PageShell title=",
+      "افتتاح": "افتتاح",
+      "رصيد_الافتتاح": "رصيد الافتتاح",
+      "${fmtsar_effectiveopeningfloat_}_ر_س": "${fmtSAR(effectiveOpeningFloat)} ر.س",
+      "إرجاع": "إرجاع",
+      "بيع": "بيع",
+      "}${fmtsar_math_abs_amt_}": "}${fmtSAR(Math.abs(amt))} ر.س",
+      "سحب": "سحب",
+      "إيداع": "إيداع",
+      "تقرير_حركة_الصندوق": "تقرير حركة الصندوق",
+      "النوع": "النوع",
+      "الملاحظة": "الملاحظة",
+      "المبلغ": "المبلغ",
+      "icon={<icons_lock_size={16}_/>}_onclick={": "\r\n            icon={<Icons.Lock size={16} />}\r\n            onClick={() => setShowClose(true)}\r\n          >\r\n            إغلاق الوردية\r\n          </Btn>\r\n        </>\r\n      }\r\n    >\r\n      {/* Hero banner */}\r\n      <div className=",
+      ">الوردية_مفتوحة</div>_<div_classname=": ">الوردية مفتوحة</div>\r\n            <div className=",
+      ">_منذ_{shift_opened}_·": ">\r\n              منذ {shift.opened} · {shift.duration}\r\n            </div>\r\n          </div>\r\n        </div>\r\n        <div className=",
+      "عدد_الفواتير": "عدد الفواتير",
+      "المبيعات_الإجمالية": "المبيعات الإجمالية",
+      "${fmtsar_totalsales_}_ر_س": "${fmtSAR(totalSales)} ر.س",
+      "الصندوق_النقدي": "الصندوق النقدي",
+      "icon={<icons_arrowdown_size={14}_/>}_onclick={": "\r\n                icon={<Icons.ArrowDown size={14} />}\r\n                onClick={() => setShowDrop(true)}\r\n              >\r\n                سحب\r\n              </Btn>\r\n              <Btn\r\n                size=",
+      "icon={<icons_arrowup_size={14}_/>}_onclick={": "\r\n                icon={<Icons.ArrowUp size={14} />}\r\n                onClick={() => setShowPickup(true)}\r\n              >\r\n                إيداع\r\n              </Btn>\r\n            </div>\r\n          }\r\n        >\r\n          <div className=",
+      "مبيعات_نقدية": "مبيعات نقدية",
+      "مرتجعات_نقدية": "مرتجعات نقدية",
+      "سحب_من_الصندوق": "سحب من الصندوق",
+      "إيداع_للصندوق": "إيداع للصندوق",
+      ">_المتوقع_في_الدرج_</span>": ">\r\n                المتوقع في الدرج\r\n              </span>\r\n              <span className=",
+      ">إجمالي_مبيعات_الوردية</span>_<span_classname=": ">إجمالي مبيعات الوردية</span>\r\n            <span className=",
+      ">{fmtsar_totalsales_}_ر_س</span>": ">{fmtSAR(totalSales)} ر.س</span>\r\n          </div>\r\n        </SectionCard>\r\n      </div>\r\n\r\n      <SectionCard title=",
+      ">الوردية_مغلقة</div>_<div_classname=": ">الوردية مغلقة</div>\r\n        <div className=",
+      ">_لازم_تفتح_وردية_وتدخل": ">\r\n          لازم تفتح وردية وتدخل رصيد الافتتاح علشان تبدأ تستقبل عمليات بيع.\r\n        </div>\r\n      </div>\r\n      <Btn variant=",
+      "icon={<icons_plus_size={16}_/>}_onclick={onopen}>": " icon={<Icons.Plus size={16} />} onClick={onOpen}>\r\n        فتح وردية جديدة\r\n      </Btn>\r\n    </div>\r\n  );\r\n}\r\n\r\ninterface OpenShiftModalProps {\r\n  open: boolean;\r\n  onClose: () => void;\r\n}\r\n\r\nfunction OpenShiftModal({ open, onClose }: OpenShiftModalProps) {\r\n  const [amt, setAmt] = useState(",
+      "فشل_فتح_الوردية": "فشل فتح الوردية",
+      ">فتح_وردية</div>_</div>_<div_classname=": ">فتح وردية</div>\r\n        </div>\r\n        <div className=",
+      ">رصيد_الافتتاح</span>_<span_classname=": ">رصيد الافتتاح</span>\r\n            <span className=",
+      ">_ده_النقد_اللي_بدأت": ">\r\n            ده النقد اللي بدأت بيه الدرج. لو فاضي اضغط 0.\r\n          </div>\r\n\r\n          {err && (\r\n            <div className=",
+      "full_onclick={onclose}>_إلغاء_</btn>_<btn": " full onClick={onClose}>\r\n              إلغاء\r\n            </Btn>\r\n            <Btn\r\n              variant=",
+      "جارٍ_الفتح": "جارٍ الفتح…",
+      "فتح_الوردية": "فتح الوردية",
+      ">ر_س</span>_</span>_</div>_}": ">ر.س</span>\r\n      </span>\r\n    </div>\r\n  );\r\n}\r\n\r\ninterface PayBarProps {\r\n  label: string;\r\n  value: number;\r\n  total: number;\r\n  barClass: string;\r\n  fgClass: string;\r\n  icon: ReactNode;\r\n}\r\n\r\nfunction PayBar({ label, value, total, barClass, fgClass, icon }: PayBarProps) {\r\n  const pct = total ? Math.round((value / total) * 100) : 0;\r\n  return (\r\n    <div>\r\n      <div className=",
+      "grid_}_>_<span>الوقت</span>_<span>النوع</span>": ",\r\n          grid,\r\n        )}\r\n      >\r\n        <span>الوقت</span>\r\n        <span>النوع</span>\r\n        <span>المرجع</span>\r\n        <span>الكاشير</span>\r\n        <span>الملاحظة</span>\r\n        <span className=",
+      ">المبلغ</span>_</div>_{list_map_m": ">المبلغ</span>\r\n      </div>\r\n      {list.map((m, i) => (\r\n        <div\r\n          key={i}\r\n          className={cn(\r\n            ",
+      "تسليم_نقدي_للإدارة": "تسليم نقدي للإدارة",
+      "إيداع_نقدي_في_الصندوق": "إيداع نقدي في الصندوق",
+      "يجب_إدخال_مبلغ_أكبر_من": "يجب إدخال مبلغ أكبر من صفر",
+      "لا_يمكن_السحب_أكثر_من": "لا يمكن السحب أكثر من المتوفر في الدرج (${fmtSAR(expectedCash)} ر.س)",
+      "فشل_الحفظ": "فشل الحفظ",
+      "إيداع_في_الصندوق": "إيداع في الصندوق",
+      ">المبلغ</span>_<span_classname=": ">المبلغ</span>\r\n            <span className=",
+      ">المتاح_في_الدرج</span>_<span_classname=": ">المتاح في الدرج</span>\r\n              <span className=",
+      ">{fmtsar_expectedcash_}_ر_س</span>": ">{fmtSAR(expectedCash)} ر.س</span>\r\n            </div>\r\n          )}\r\n          {validationError && (\r\n            <div className=",
+      ">السبب</span>_<select_value={reason}_onchange={_e": ">السبب</span>\r\n            <select\r\n              value={reason}\r\n              onChange={(e) => setReason(e.target.value)}\r\n              className=",
+      ">_{isdrop_<>_<option>تسليم_نقدي": "\r\n            >\r\n              {isDrop ? (\r\n                <>\r\n                  <option>تسليم نقدي للإدارة</option>\r\n                  <option>صرف نثريات</option>\r\n                  <option>دفع لمورد</option>\r\n                  <option>سبب آخر</option>\r\n                </>\r\n              ) : (\r\n                <>\r\n                  <option>إيداع نقدي في الصندوق</option>\r\n                  <option>إيداع من الإدارة</option>\r\n                  <option>سبب آخر</option>\r\n                </>\r\n              )}\r\n            </select>\r\n          </label>\r\n\r\n          {error && (\r\n            <div className=",
+      "full_onclick={onclose}_disabled={issaving}>_إلغاء_</btn>": " full onClick={onClose} disabled={isSaving}>\r\n              إلغاء\r\n            </Btn>\r\n            <Btn\r\n              variant=",
+      "تأكيد": "تأكيد",
+      "فشل_إغلاق_الوردية": "فشل إغلاق الوردية",
+      ">إغلاق_الوردية</div>_<div_classname=": ">إغلاق الوردية</div>\r\n          <div className=",
+      ">_عُد_النقدية_في_الدرج": ">\r\n            عُد النقدية في الدرج وأكّد المبلغ\r\n          </div>\r\n        </div>\r\n        <button\r\n          onClick={onClose}\r\n          className=",
+      ">ملخّص_الوردية</div>_<cashrow_label=": ">ملخّص الوردية</div>\r\n          <CashRow label=",
+      "إيداعات": "إيداعات",
+      ">_{fmtsar_shift_expectedcash_}": ">\r\n              {fmtSAR(shift.expectedCash)} ر.س\r\n            </span>\r\n          </div>\r\n        </div>\r\n\r\n        <div className=",
+      ">المبلغ_المعدود</div>_<div_classname=": ">المبلغ المعدود</div>\r\n          <div\r\n            className=",
+      "مطابق": "مطابق",
+      "زيادة": "زيادة",
+      "عجز": "عجز",
+      "}_{fmtsar_math_abs_diff": "}\r\n                {fmtSAR(Math.abs(diff))} ر.س\r\n              </span>\r\n            </div>\r\n          )}\r\n\r\n          {err && (\r\n            <div className=",
+      "جارٍ_الإغلاق": "جارٍ الإغلاق…",
+      "تأكيد_الإغلاق_وطباعة_z": "تأكيد الإغلاق وطباعة Z"
+    },
+    "data\\catalog.ts": {
+      "أم_محمد": "أم محمد",
+      "زائر": "زائر"
+    },
+    "hooks\\useOrders.ts": {
+      "زائر": "زائر",
+      "مكتملة": "مكتملة",
+      "مرتجعة": "مرتجعة",
+      "ملغاة": "ملغاة",
+      "قيد_الانتظار": "قيد الانتظار",
+      "نقدي": "نقدي",
+      "بطاقة_مدى/فيزا": "بطاقة مدى/فيزا",
+      "تحويل": "تحويل"
+    },
+    "hooks\\useCheckout.ts": {
+      "فشل_إنشاء_الفاتورة": "فشل إنشاء الفاتورة"
+    },
+    "pages\\pos\\_components\\modals\\PaymentModal.tsx": {
+      "فشل_إنشاء_الفاتورة": "فشل إنشاء الفاتورة",
+      ">_إتمام_الدفع_</div>_<div": ">\r\n            إتمام الدفع\r\n          </div>\r\n          <div className=",
+      ">_اختر_طريقة_الدفع_المناسبة": ">\r\n            اختر طريقة الدفع المناسبة للعميل\r\n          </div>\r\n        </div>\r\n        <button\r\n          onClick={onClose}\r\n          disabled={stage === ",
+      ">_طريقة_الدفع_</div>_{payment_methods": ">\r\n              طريقة الدفع\r\n            </div>\r\n            {PAYMENT_METHODS.map((m) => {\r\n              const disabled = m.id === ",
+      ">الإجمالي_المستحق</div>_<div_classname=": ">الإجمالي المستحق</div>\r\n              <div className=",
+      ">ر_س</span>_</div>_</div>_{method": ">ر.س</span>\r\n              </div>\r\n            </div>\r\n\r\n            {method === ",
+      "الباقي_للعميل": "الباقي للعميل",
+      "المتبقي": "المتبقي",
+      "${fmtsar_change_}_ر_س": "${fmtSAR(change)} ر.س",
+      "${fmtsar_total_tenderednum_}_ر": "${fmtSAR(total - tenderedNum)} ر.س",
+      "أدخل_البطاقة_في_القارئ": "أدخل البطاقة في القارئ",
+      "قارئ_البطاقات_غير_متصل": "قارئ البطاقات غير متصل",
+      "<>سيتم_إرسال{": " ? (\r\n                      <>سيتم إرسال{",
+      "}_ر_س_للجهاز_عند": "}\r\n                        ر.س للجهاز عند تأكيد الدفع.\r\n                      </>\r\n                    ) : (\r\n                      ",
+      ">امسح_برمز_qr_من_تطبيق": ">امسح برمز QR من تطبيق المحفظة الرقمية</div>\r\n              </div>\r\n            )}\r\n\r\n            {method === ",
+      ">_المبلغ_المدفوع_بالبطاقة_</div>": ">\r\n                    المبلغ المدفوع بالبطاقة\r\n                  </div>\r\n                  <input\r\n                    className=",
+      ">المتبقي_نقداً</span>_<span_classname=": ">المتبقي نقداً</span>\r\n                  <span className=",
+      ">_{fmtsar_splitremaining_}_ر": ">\r\n                    {fmtSAR(splitRemaining)} ر.س\r\n                  </span>\r\n                </div>\r\n                <div className=",
+      ">_أدخل_أولاً_مبلغ_البطاقة": ">\r\n                  أدخل أولاً مبلغ البطاقة. بعد التأكيد ستظهر شاشة لاستلام النقدي.\r\n                </div>\r\n              </div>\r\n            )}\r\n\r\n            <div className=",
+      "full_disabled={_canconfirm}_onclick={handlepay}_icon={<icons": "\r\n              full\r\n              disabled={!canConfirm}\r\n              onClick={handlePay}\r\n              icon={<Icons.Check size={18} />}\r\n              style={{ marginTop: 12 }}\r\n            >\r\n              تأكيد الدفع\r\n            </Btn>\r\n          </div>\r\n        </div>\r\n      )}\r\n\r\n      {stage === ",
+      "جاري_معالجة_الدفع_بالبطاقة": "جاري معالجة الدفع بالبطاقة...",
+      "جاري_معالجة_الدفعة": "جاري معالجة الدفعة...",
+      "يرجى_عدم_سحب_البطاقة": "يرجى عدم سحب البطاقة",
+      "تأكيد_العملية": "تأكيد العملية",
+      ">تم_الدفع_بنجاح</div>_{authcode_&&": ">تم الدفع بنجاح</div>\r\n            {authCode && (\r\n              <div className=",
+      ">_رمز_التفويض_<span_classname=": ">\r\n                رمز التفويض: <span className="
+    },
+    "hooks\\useCollections.ts": {
+      "الكل": "الكل"
+    },
+    "hooks\\useCountries.ts": {
+      "فشل_تحميل_الدول": "فشل تحميل الدول"
+    },
+    "hooks\\useHardwareUSB.ts": {
+      "لم_يتم_العثور_على_منفذ": "لم يتم العثور على منفذ USB مناسب",
+      "webusb_غير_مدعوم": "WebUSB غير مدعوم",
+      "الطابعة_غير_متصلة": "الطابعة غير متصلة",
+      "قمرة_pos\\n": "قمرة POS\\n",
+      "طباعة_اختبارية\\n": "طباعة اختبارية\\n",
+      "التاريخ_${new_date_tolocaledatestring": "التاريخ: ${new Date().toLocaleDateString(",
+      "الوقت_${new_date_tolocaletimestring": "الوقت: ${new Date().toLocaleTimeString(",
+      "\\nحالة_الطابعة_جاهزة_✓\\n": "\\nحالة الطابعة: جاهزة ✓\\n",
+      "شكراً_لاستخدام_قمرة\\n": "شكراً لاستخدام قمرة\\n",
+      "الميزان_الرقمي_يدعم_وضع_الخادم": "الميزان الرقمي يدعم وضع الخادم المحلي فقط حاليًا",
+      "الدفع_بالبطاقة_مرفوض": "الدفع بالبطاقة مرفوض"
+    },
+    "pages\\pos\\_components\\TicketPanel.tsx": {
+      "الطابعة_غير_متصلة": "الطابعة غير متصلة",
+      "بدون_اسم": "بدون اسم",
+      "الإجمالي": "الإجمالي",
+      ">_الفاتورة_الحالية_</div>_<div": ">\n            الفاتورة الحالية\n          </div>\n          <div className=",
+      "حفظ_الفاتورة": "حفظ الفاتورة",
+      ">_<icons_pause_size={14}_/>": "\n        >\n          <Icons.Pause size={14} /> تعليق\n        </button>\n        <button\n          onClick={onClear}\n          disabled={linesEmpty}\n          title=",
+      "}_{_customer_ordercount_0": "}\n                {(customer.orderCount ?? 0) > 0 && (\n                  <span> • {customer.orderCount} زيارة</span>\n                )}\n              </div>\n            </>\n          ) : (\n            <>\n              <div className=",
+      ">إضافة_عميل</div>_<div_classname=": ">إضافة عميل</div>\n              <div className=",
+      ">_ربط_الفاتورة_برقم_جوال": ">\n                ربط الفاتورة برقم جوال أو حساب\n              </div>\n            </>\n          )}\n        </div>\n        {customer ? (\n          <button\n            onClick={(e) => {\n              e.stopPropagation();\n              onClearCustomer?.();\n            }}\n            className=",
+      "إزالة_العميل": "إزالة العميل",
+      "حذف": "حذف",
+      ">_ر_س_</span>_</div>": ">\n                ر.س\n              </span>\n            </div>\n            <div className=",
+      "}_>_ر_س_</span>": ",\n            )}\n          >\n            ر.س\n          </span>\n        )}\n      </span>\n    </div>\n  );\n}\n\ninterface TicketPanelProps {\n  posHandel: string;\n  lines: CartLine[];\n  customer: Customer | null;\n  onQty: (id: string, qty: number) => void;\n  onRemove: (id: string) => void;\n  onPark: () => void;\n  onClear: () => void;\n  onPickCustomer: () => void;\n  onClearCustomer?: () => void;\n  onOpenDiscount: () => void;\n  onOpenNote: () => void;\n  discount: Discount;\n  note: string;\n  parkedCarts: ParkedCart[];\n  onUnpark: (id: string) => void;\n  onDeleteParked: (id: string) => void;\n  totals: Totals;\n  priceLoading?: boolean;\n  onCheckout: () => void;\n  showDrawerStatus: boolean;\n  /** When true the panel sits on the LEFT of the products grid (drag-right → wider).\n   *  When false (default) the panel sits on the RIGHT (drag-left → wider). */\n  isTicketLeft?: boolean;\n  /** When true the panel fills its parent (mobile sheet). Disables fixed width and drag handle. */\n  embedded?: boolean;\n  /** Whether a shift is currently open. Disables checkout when false. */\n  shiftOpen?: boolean;\n}\n\nexport function TicketPanel({\n  posHandel,\n  lines,\n  customer,\n  onQty,\n  onRemove,\n  onPark,\n  onClear,\n  onPickCustomer,\n  onClearCustomer,\n  onOpenDiscount,\n  onOpenNote,\n  discount,\n  note,\n  parkedCarts,\n  onUnpark,\n  onDeleteParked,\n  totals,\n  priceLoading,\n  onCheckout,\n  showDrawerStatus,\n  isTicketLeft = false,\n  embedded = false,\n  shiftOpen = true,\n}: TicketPanelProps) {\n  const [parkedOpen, setParkedOpen] = useState(false);\n  const empty = lines.length === 0;\n  const hwPrinter = useHardware((s) => s.printerConnection);\n  const hwDrawer = useHardware((s) => s.drawerState);\n  const width = useLayout((s) => s.ticketWidth);\n  const setTicketWidth = useLayout((s) => s.setTicketWidth);\n\n  const dragState = useRef<{ startX: number; startWidth: number } | null>(null);\n  const [dragging, setDragging] = useState(false);\n  const [hoverHandle, setHoverHandle] = useState(false);\n  const railVisible = dragging || hoverHandle;\n\n  const onDragMove = useCallback(\n    (e: PointerEvent) => {\n      const s = dragState.current;\n      if (!s) return;\n      const delta = e.clientX - s.startX;\n      const next = isTicketLeft ? s.startWidth + delta : s.startWidth - delta;\n      setTicketWidth(next);\n    },\n    [isTicketLeft, setTicketWidth],\n  );\n\n  /* eslint-disable react-hooks/immutability */\n  const onDragEnd = useCallback(() => {\n    dragState.current = null;\n    setDragging(false);\n    document.body.style.cursor = ",
+      "اسحب_لتغيير_عرض_لوحة_الطلب": "اسحب لتغيير عرض لوحة الطلب",
+      ">الفاتورة_فارغة</div>_<div_classname=": ">الفاتورة فارغة</div>\n            <div className=",
+      ">_ابدأ_بإضافة_منتج_من": ">\n              ابدأ بإضافة منتج من الشبكة، أو امسح الباركود، أو ابحث برمز SKU.\n            </div>\n          </div>\n        ) : (\n          <AnimatePresence initial={false}>\n            {lines.map((l) => (\n              <LineItem key={l.id} line={l} onQty={onQty} onRemove={onRemove} />\n            ))}\n          </AnimatePresence>\n        )}\n      </div>\n\n      <div className=",
+      "icon={<icons_discount_size={14}_/>}_onclick={onopendiscount}": "\n          icon={<Icons.Discount size={14} />}\n          onClick={onOpenDiscount}\n          disabled={empty}\n        >\n          خصم\n          {discount.value > 0 && (\n            <span className=",
+      "icon={<icons_note_size={14}_/>}_onclick={onopennote}": "\n          icon={<Icons.Note size={14} />}\n          onClick={onOpenNote}\n          disabled={empty}\n        >\n          ملاحظة\n          {note && <span className=",
+      "icon={<icons_layers_size={14}_/>}_disabled={parkedcarts": "\n              icon={<Icons.Layers size={14} />}\n              disabled={parkedCarts.length === 0}\n            >\n              المعلّقة\n              <span className=",
+      ">_الفواتير_المعلّقة_</span>_<span": ">\n                الفواتير المعلّقة\n              </span>\n              <span className=",
+      ">_لا_توجد_فواتير_معلّقة": ">\n                لا توجد فواتير معلّقة\n              </div>\n            ) : (\n              <div className=",
+      ">_{itemcount}_قطعة_·_{fmtsar": ">\n                          {itemCount} قطعة · {fmtSAR(subtotal)} ر.س · {time}\n                        </div>\n                      </div>\n                      <button\n                        onClick={() => {\n                          onUnpark(pc.id);\n                          setParkedOpen(false);\n                        }}\n                        className=",
+      "استرجاع": "استرجاع",
+      "المجموع_الفرعي": "المجموع الفرعي",
+      "الخصم": "الخصم",
+      "ثابت": "ثابت",
+      "ضريبة_القيمة_المضافة": "ضريبة القيمة المضافة",
+      ">_{totals_itemcount}_قطعة_·": ">\n            {totals.itemCount} قطعة · {lines.length} أصناف\n          </div>\n        </div>\n\n        <div\n          className={cn(\n            ",
+      ">_لا_توجد_وردية_مفتوحة": ">\n              لا توجد وردية مفتوحة. يرجى فتح وردية من شاشة الورديات قبل بدء البيع.\n            </div>\n          ) : null}\n          <Btn\n            variant=",
+      "full_disabled={empty_||_shiftopen}_onclick={oncheckout}": "\n            full\n            disabled={empty || !shiftOpen}\n            onClick={onCheckout}\n            iconRight={<Icons.ArrowLeft size={20} />}\n          >\n            الدفع\n            <span className=",
+      ">·_{fmtsar_totals_total_}": ">· {fmtSAR(totals.total)} ر.س</span>\n          </Btn>\n          {showDrawerStatus && (\n            <div className=",
+      "الدرج_مفتوح": "الدرج: مفتوح",
+      "الدرج_مغلق": "الدرج: مغلق",
+      "الطابعة_جاهزة": "الطابعة: جاهزة",
+      ">f9_للدفع</span>_</div>_}_</div>": ">F9 للدفع</span>\n            </div>\n          )}\n        </div>\n\n        {priceLoading && (\n          <div className="
+    },
+    "pages\\pos\\_components\\modals\\ReceiptModal.tsx": {
+      "نقدي": "نقدي",
+      "تحويل": "تحويل",
+      "بطاقة": "بطاقة",
+      "مقسّم": "مقسّم",
+      ">تم_البيع</div>_<div_classname=": ">تم البيع</div>\r\n              <div className=",
+      ">الإيصال</div>_<btn_icon={<icons_printer_size={16}": ">الإيصال</div>\r\n          <Btn\r\n            icon={<Icons.Printer size={16} />}\r\n            onClick={() => receiptRef.current?.print()}\r\n          >\r\n            طباعة\r\n          </Btn>\r\n          {/*\r\n          <Btn icon={<Icons.Phone size={16} />}>إرسال SMS</Btn>\r\n          <Btn icon={<Icons.Note size={16} />}>إرسال بالبريد</Btn>\r\n          */}\r\n\r\n          <div className="
+    },
+    "lib\\constants\\payment.constant.ts": {
+      "بطاقة_مدى/فيزا": "بطاقة مدى/فيزا",
+      "نقداً": "نقداً",
+      "دفع_كاش": "دفع كاش",
+      "قارئ_البطاقة": "قارئ البطاقة",
+      "تحويل_بنكي": "تحويل بنكي",
+      "دفع_مقسّم": "دفع مقسّم",
+      "بطاقة_+_نقدي": "بطاقة + نقدي"
+    },
+    "hooks\\useShiftMutations.ts": {
+      "لا_توجد_وردية_مفتوحة": "لا توجد وردية مفتوحة"
+    },
+    "lib\\local-server-actions\\orders.ts": {
+      "الفاتورة_غير_موجودة": "الفاتورة غير موجودة"
+    },
+    "lib\\schemes\\customer.schema.ts": {
+      "الاسم_قصير_جداً": "الاسم قصير جداً",
+      "الاسم_طويل_جداً": "الاسم طويل جداً",
+      "رقم_الجوال_غير_صحيح": "رقم الجوال غير صحيح",
+      "بريد_إلكتروني_غير_صحيح": "بريد إلكتروني غير صحيح"
+    },
+    "lib\\schemes\\discount.schema.ts": {
+      "القيمة_غير_صحيحة": "القيمة غير صحيحة",
+      "القيمة_لا_يمكن_أن_تكون": "القيمة لا يمكن أن تكون سالبة",
+      "النسبة_لا_يمكن_أن_تتجاوز": "النسبة لا يمكن أن تتجاوز 100%"
+    },
+    "lib\\schemes\\note.schema.ts": {
+      "الملاحظة_طويلة_جداً": "الملاحظة طويلة جداً"
+    },
+    "lib\\stores\\cart.ts": {
+      "بدون_اسم": "بدون اسم"
+    },
+    "pages\\pos\\_components\\modals\\CustomerModal.tsx": {
+      "بدون_اسم": "بدون اسم",
+      "رجوع": "رجوع",
+      "اختيار_عميل": "اختيار عميل",
+      "إضافة_عميل_جديد": "إضافة عميل جديد",
+      "ابحث_بالاسم_أو_رقم_الجوال": "ابحث بالاسم أو رقم الجوال",
+      ">جارٍ_البحث_</div>_</div>_list": ">جارٍ البحث…</div>\r\n          </div>\r\n        ) : list.length === 0 ? (\r\n          <div className=",
+      "لا_يوجد_عميل_بهذا_البحث": "لا يوجد عميل بهذا البحث.",
+      "لا_يوجد_عملاء_بعد": "لا يوجد عملاء بعد.",
+      ">{visits}_زيارة</div>_</div>_</button>_}": ">{visits} زيارة</div>\r\n                </div>\r\n              </button>\r\n            );\r\n          })\r\n        )}\r\n      </div>\r\n\r\n      <Btn\r\n        variant=",
+      "icon={<icons_plus_size={16}_/>}_style={{": "\r\n        icon={<Icons.Plus size={16} />}\r\n        style={{ marginTop: 12 }}\r\n        onClick={onAddNew}\r\n      >\r\n        إضافة عميل جديد\r\n      </Btn>\r\n    </>\r\n  );\r\n}\r\n\r\ninterface AddModeProps {\r\n  initialName: string;\r\n  initialPhone: string;\r\n  onCancel: () => void;\r\n  onCreate: (input: {\r\n    fullname: string;\r\n    phone?: string;\r\n    country?: string;\r\n  }) => Promise<void>;\r\n}\r\n\r\nconst EGYPT_ID = ",
+      "رقم_الجوال_يجب_أن_يحتوي": "رقم الجوال يجب أن يحتوي على أرقام فقط",
+      "رقم_الجوال_غير_صحيح_يجب": "رقم الجوال غير صحيح (يجب أن يكون بين 7 و 15 رقم)",
+      "اسم_العميل_مطلوب": "اسم العميل مطلوب",
+      "فشل_الإضافة": "فشل الإضافة",
+      "الاسم_الكامل": "الاسم الكامل",
+      "مثال_محمد_عبدالله": "مثال: محمد عبدالله",
+      ">_رقم_الجوال_</label>_<div": ">\r\n          رقم الجوال\r\n        </label>\r\n        <div className=",
+      "onclick={oncancel}>_إلغاء_</btn>_<btn_variant=": " onClick={onCancel}>\r\n          إلغاء\r\n        </Btn>\r\n        <Btn\r\n          variant=",
+      "جارٍ_الحفظ": "جارٍ الحفظ…",
+      "حفظ_وربط_بالفاتورة": "حفظ وربط بالفاتورة"
+    },
+    "pages\\pos\\_components\\ProductsArea.tsx": {
+      "بدون_اسم": "بدون اسم",
+      ">ر_س</span>_</span>_<span_classname={cn": ">ر.س</span>\r\n            </span>\r\n            <span\r\n              className={cn(\r\n                ",
+      "فئات_المنتجات": "فئات المنتجات",
+      "جميع_الخيارات_نفدت_من_المخزون": "جميع الخيارات نفدت من المخزون",
+      ">_نفد_المخزون_</span>_}": ">\r\n          نفد المخزون\r\n        </span>\r\n      )}\r\n      {hasVariants && !oos && (\r\n        <span className=",
+      "متوفر_بمتغيرات": "متوفر بمتغيرات",
+      "${stock}_بالمخزن": "${stock} بالمخزن",
+      "المنتج_غير_موجود": "المنتج غير موجود",
+      "الباركود": "الباركود ",
+      "تمت_الإضافة": "تمت الإضافة",
+      ">جارٍ_تحميل_المنتجات_</div>_</div>": ">جارٍ تحميل المنتجات…</div>\r\n            </div>\r\n          ) : error ? (\r\n            <div className=",
+      ">_تعذّر_تحميل_المنتجات_</div>": ">\r\n                تعذّر تحميل المنتجات\r\n              </div>\r\n              <div className=",
+      "icon={<icons_refresh_size={14}_/>}_onclick={onreload}": "\r\n                  icon={<Icons.Refresh size={14} />}\r\n                  onClick={onReload}\r\n                >\r\n                  إعادة المحاولة\r\n                </Btn>\r\n              )}\r\n            </div>\r\n          ) : products.length === 0 ? (\r\n            <div className=",
+      ">_لا_توجد_منتجات_مطابقة": ">\r\n              لا توجد منتجات مطابقة. جرّب مصطلح بحث آخر أو غيّر التصنيف.\r\n            </div>\r\n          ) : (\r\n            <div\r\n              className={\r\n                density === "
+    },
+    "lib\\utils\\auth-bootstrap.ts": {
+      "الكاشير": "الكاشير"
+    },
+    "pages\\location-picker\\page.tsx": {
+      "الكاشير": "الكاشير",
+      ">_اختر_موقع_البيع_</h1>": ">\n            اختر موقع البيع\n          </h1>\n          <p className=",
+      ">_هذا_الجهاز_هيشتغل_من": ">\n            هذا الجهاز هيشتغل من الموقع اللي تختاره. تقدر تغيّره من الشريط الجانبي.\n          </p>\n        </div>\n\n        <LocationsList selectedId={null} onSelect={(loc) => setLocation(loc._id)} />\n\n        <div className=",
+      "تسجيل_خروج": "تسجيل خروج؟"
+    },
+    "pages\\store-picker\\page.tsx": {
+      "الكاشير": "الكاشير",
+      "تسجيل_خروج": "تسجيل خروج؟",
+      "icon={<icons_refresh_size={14}_/>}_onclick={": "\n          icon={<Icons.Refresh size={14} />}\n          onClick={() => void refetch()}\n        >\n          إعادة المحاولة\n        </Btn>\n      </div>\n    );\n  }\n\n  if (!data || data.length === 0) {\n    return (\n      <div className=",
+      "/>_جارٍ_تحميل_المتاجر_</div>": " />\n          جارٍ تحميل المتاجر…\n        </div>\n      </div>\n    );\n  }\n\n  if (error) {\n    return (\n      <div\n        dir=",
+      ">تعذّر_تحميل_المتاجر</div>_<div_classname=": ">تعذّر تحميل المتاجر</div>\n          <div className=",
+      ">_لا_توجد_متاجر_متاحة": ">\n          لا توجد متاجر متاحة لهذا الحساب.\n        </div>\n      </div>\n    );\n  }\n\n  return (\n    <div\n      dir=",
+      ">اختر_المتجر</h1>_<p_classname=": ">اختر المتجر</h1>\n          <p className=",
+      ">_اختر_المتجر_اللي_تبي": ">\n            اختر المتجر اللي تبي تشتغل عليه. تقدر تغيّره من الشريط الجانبي.\n          </p>\n        </div>\n\n        <div className="
+    },
+    "lib\\utils\\format.ts": {
+      "يناير": "يناير",
+      "فبراير": "فبراير",
+      "مارس": "مارس",
+      "أبريل": "أبريل",
+      "مايو": "مايو",
+      "يونيو": "يونيو",
+      "يوليو": "يوليو",
+      "أغسطس": "أغسطس",
+      "سبتمبر": "سبتمبر",
+      "أكتوبر": "أكتوبر",
+      "نوفمبر": "نوفمبر",
+      "ديسمبر": "ديسمبر"
+    },
+    "pages\\location-picker\\_components\\LocationModal.tsx": {
+      ">تغيير_الموقع</div>_<div_classname=": ">تغيير الموقع</div>\n          <div className=",
+      ">_اختر_الموقع_اللي_عايز": ">\n            اختر الموقع اللي عايز تشتغل منه\n          </div>\n        </div>\n        <button\n          onClick={onClose}\n          className="
+    },
+    "pages\\location-picker\\_components\\LocationsList.tsx": {
+      ">جارٍ_تحميل_المواقع_</div>_</div>": ">جارٍ تحميل المواقع…</div>\n      </div>\n    );\n  }\n\n  if (error) {\n    return (\n      <div className=",
+      ">تعذّر_تحميل_المواقع</div>_<div_classname=": ">تعذّر تحميل المواقع</div>\n        <div className=",
+      "icon={<icons_refresh_size={14}_/>}_onclick={": "\n          icon={<Icons.Refresh size={14} />}\n          onClick={() => void refetch()}\n        >\n          إعادة المحاولة\n        </Btn>\n      </div>\n    );\n  }\n\n  if (!data || data.length === 0) {\n    return (\n      <div className=",
+      ">_لا_توجد_مواقع_متاحة": ">\n        لا توجد مواقع متاحة لهذا الحساب.\n      </div>\n    );\n  }\n\n  return (\n    <div className=",
+      ">_أساسي_</span>_}_</span>": ">\n                    أساسي\n                  </span>\n                )}\n              </span>\n              {subtitle && (\n                <span className="
+    },
+    "pages\\pos\\page.tsx": {
+      "عرض_السلة": "عرض السلة",
+      ">عرض_السلة</span>_</span>_<span_classname=": ">عرض السلة</span>\n          </span>\n          <span className=",
+      ">ر_س</span>_</span>_</button>_}": ">ر.س</span>\n          </span>\n        </button>\n      )}\n\n      {/* Mobile: cart bottom sheet */}\n      <Sheet open={mobileCartOpen} onOpenChange={setMobileCartOpen}>\n        <SheetContent\n          side=",
+      ">السلة</sheettitle>_<button_onclick={_=>_setmobilecartopen": ">السلة</SheetTitle>\n          <button\n            onClick={() => setMobileCartOpen(false)}\n            aria-label="
+    },
+    "pages\\pos\\_components\\modals\\DiscountModal.tsx": {
+      ">تطبيق_خصم</div>_</div>_<div_classname=": ">تطبيق خصم</div>\n        </div>\n\n        <div className=",
+      "نسبة_%": "نسبة %",
+      "مبلغ_ثابت_ر_س": "مبلغ ثابت ر.س",
+      "مثال_10": "مثال: 10",
+      "مثال_25_00": "مثال: 25.00",
+      "full_onclick={_=>_{_onapply": "\n            full\n            onClick={() => {\n              onApply({ type, value: 0 });\n              onClose();\n            }}\n          >\n            إزالة الخصم\n          </Btn>\n          <Btn\n            variant="
+    },
+    "pages\\pos\\_components\\modals\\NoteModal.tsx": {
+      ">_ملاحظة_على_الفاتورة_</div>": ">\n            ملاحظة على الفاتورة\n          </div>\n        </div>\n        <textarea\n          value={text}\n          onChange={(e) => setText(e.target.value)}\n          rows={4}\n          placeholder=",
+      "onclose_}}_>_إزالة_</btn>": ");\n              onClose();\n            }}\n          >\n            إزالة\n          </Btn>\n          <Btn\n            variant="
+    },
+    "pages\\pos\\_components\\modals\\VariantModal.tsx": {
+      ">ر_س</span>_</div>_}_</div>": ">ر.س</span>\n              </div>\n            )}\n          </div>\n          <button\n            onClick={handleClose}\n            className=",
+      ">_لا_توجد_خيارات_متاحة": ">\n            لا توجد خيارات متاحة\n          </div>\n        ) : (\n          <div className=",
+      ">ر_س</span>_</div>_</div>_{matchingvariant": ">ر.س</span>\n                </div>\n              </div>\n              {matchingVariant.quantity != null && (\n                <div\n                  className={cn(\n                    ",
+      "نفد_المخزون": "نفد المخزون",
+      "${availablestock}_متبقي": "${availableStock} متبقي",
+      ">_{cartqty}_في_الفاتورة_حالياً": ">\n                {cartQty} في الفاتورة حالياً\n              </div>\n            )}\n          </div>\n        )}\n\n        <div className=",
+      "onclick={handleclose}>_إلغاء_</btn>_<btn_variant=": " onClick={handleClose}>\n            إلغاء\n          </Btn>\n          <Btn\n            variant="
+    },
+    "pages\\pos\\_components\\modals\\VariantsDrawer.tsx": {
+      ">_{variants_length}_متغير{variants_length": ">\n              {variants.length} متغير{variants.length !== 1 ? ",
+      ">_لا_توجد_متغيرات_متاحة": ">\n            لا توجد متغيرات متاحة\n          </div>\n        ) : (\n          <div className=",
+      ">_نفدت_</span>_}_</div>": ">\n                        نفدت\n                      </span>\n                    )}\n                  </div>\n\n                  <div className=",
+      ">_ر_س_</span>_</span>": ">\n                        ر.س\n                      </span>\n                    </span>\n                    <span\n                      className={cn(\n                        ",
+      "${remaining}_متبقي": "${remaining} متبقي"
+    }
+  }
+}
